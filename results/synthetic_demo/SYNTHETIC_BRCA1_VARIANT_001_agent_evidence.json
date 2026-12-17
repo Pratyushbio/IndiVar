@@ -1,0 +1,258 @@
+{
+    "agent": "Evidence Synthesis Agent",
+    "status": "synthesis_completed",
+    "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+    "gene": "BRCA1",
+    "module_status": {
+        "clinical": "completed",
+        "population": "evidence_extracted",
+        "functional": "evidence_extracted",
+        "literature": "awaiting_literature_records"
+    },
+    "clinical_evidence": {
+        "source_annotation": "Uncertain_significance",
+        "independent_classification": null,
+        "human_review_required": true
+    },
+    "population_evidence": {
+        "agent": "Population Evidence Agent",
+        "status": "evidence_extracted",
+        "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+        "gene": "BRCA1",
+        "genomeindia": {
+            "allele_frequency": 0.0001,
+            "allele_count": 2,
+            "allele_number": 20000,
+            "population_context": "Indian population"
+        },
+        "gnomad_exomes": {
+            "global_allele_frequency": 0.0001,
+            "south_asian_allele_frequency": 0.0001
+        },
+        "gnomad_genomes": {
+            "global_allele_frequency": null,
+            "south_asian_allele_frequency": null
+        },
+        "gnomad_status": "synthetic_demo",
+        "evidence_gaps": [
+            "gnomAD global genome frequency unavailable",
+            "gnomAD South Asian genome frequency unavailable"
+        ],
+        "interpretation_limitations": [
+            "Population frequency is not a clinical diagnosis.",
+            "South Asian gnomAD frequency is not India-specific.",
+            "Exome and genome frequencies must be interpreted separately.",
+            "Missing frequency is not equivalent to zero frequency."
+        ],
+        "pathogenicity_assigned": false,
+        "human_review_required": true
+    },
+    "functional_evidence": {
+        "agent": "Functional Evidence Agent",
+        "status": "evidence_extracted",
+        "variant_consequence": "synthetic_prediction",
+        "impact": "SYNTHETIC_DEMO_VALUE",
+        "transcript": {
+            "transcript_id": "SYNTHETIC_TRANSCRIPT",
+            "amino_acids": "SYNTHETIC_DEMO_VALUE",
+            "annotation_status": "synthetic_demo"
+        },
+        "sift": {
+            "prediction": "synthetic_prediction",
+            "score": 0.5
+        },
+        "polyphen": {
+            "prediction": "synthetic_prediction",
+            "score": 0.5
+        },
+        "findings": [
+            "SIFT and PolyPhen predictions extracted; no predefined discordance pattern identified."
+        ],
+        "evidence_gaps": [],
+        "interpretation_limitations": [
+            "SIFT and PolyPhen are computational predictions.",
+            "Computational predictions are not experimental functional assays.",
+            "Prediction discordance is not automatically a clinical classification conflict."
+        ],
+        "pathogenicity_assigned": false,
+        "human_review_required": true
+    },
+    "literature_evidence": {
+        "agent": "Literature Evidence Agent",
+        "status": "awaiting_literature_records",
+        "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+        "gene": "BRCA1",
+        "literature_records": [],
+        "literature_record_count": 0,
+        "evidence_gaps": [
+            "No literature records supplied for investigation."
+        ],
+        "retrieval_performed": false,
+        "citation_verification_performed": false,
+        "llm_interpretation_performed": false,
+        "pathogenicity_assigned": false,
+        "human_review_required": true
+    },
+    "evidence_conflicts": [],
+    "evidence_gaps_by_module": {
+        "clinical": [
+            "Independent ClinVar API classification unavailable.",
+            "Independent ClinVar review status unavailable.",
+            "Independent clinical classification unavailable."
+        ],
+        "population": [
+            "gnomAD global genome frequency unavailable",
+            "gnomAD South Asian genome frequency unavailable"
+        ],
+        "functional": [],
+        "literature": [
+            "No literature records supplied for investigation."
+        ]
+    },
+    "consolidated_evidence_gaps": [
+        "clinical: Independent ClinVar API classification unavailable.",
+        "clinical: Independent ClinVar review status unavailable.",
+        "clinical: Independent clinical classification unavailable.",
+        "population: gnomAD global genome frequency unavailable",
+        "population: gnomAD South Asian genome frequency unavailable",
+        "literature: No literature records supplied for investigation."
+    ],
+    "interpretation": {
+        "clinical_classification_assigned": false,
+        "pathogenicity_assigned": false,
+        "research_priority_assigned": false,
+        "human_review_required": true
+    },
+    "limitations": [
+        "Synthesis is deterministic and rule-based.",
+        "No LLM-based reasoning has been performed.",
+        "No independent clinical classification is generated.",
+        "Population frequency is not clinical evidence of pathogenicity.",
+        "Human expert review remains necessary."
+    ],
+    "provenance": {
+        "provenance_schema_version": "1.0",
+        "gene": "BRCA1",
+        "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+        "agent_provenance": {
+            "clinical": {
+                "agent_name": "Clinical Evidence Agent",
+                "agent_status": "completed",
+                "source_file": "clinical_evidence_source",
+                "source_record_count": 1,
+                "source_record": {
+                    "GIDB_ID": "SYNTHETIC_RECORD_001",
+                    "CHROM": "SYNTHETIC_CHROMOSOME",
+                    "POS": 1,
+                    "REF": "A",
+                    "ALT": "G",
+                    "freq": 0.0001,
+                    "AC": 2,
+                    "AN": 20000,
+                    "NS": 1,
+                    "NS_GT": 1,
+                    "HOM_A1": 1,
+                    "HET": 1,
+                    "HOM_A2": 1,
+                    "HAP_A1": 1,
+                    "HAP_A2": 1,
+                    "Consequence": "synthetic_prediction",
+                    "IMPACT": "SYNTHETIC_DEMO_VALUE",
+                    "SYMBOL": "BRCA1",
+                    "HGVSc": "SYNTHETIC_ANNOTATION",
+                    "HGVSp": "SYNTHETIC_ANNOTATION",
+                    "Existing_variation": "SYNTHETIC_DEMO_VALUE",
+                    "ClinVar": 1,
+                    "ClinVar_CLNDN": "SYNTHETIC_DEMO_VALUE",
+                    "ClinVar_CLNSIG": "Uncertain_significance",
+                    "Phenotype_category": "SYNTHETIC_DEMO_VALUE",
+                    "ClinVar_ID": 2,
+                    "clinvar_uid": 0.5,
+                    "accession": "SYNTHETIC_DEMO_VALUE",
+                    "title": "Synthetic demonstration record",
+                    "clinical_significance": null,
+                    "review_status": null,
+                    "retrieval_status": "synthetic_demo",
+                    "error": null,
+                    "variant_id_reconstructed": "SYNTHETIC_BRCA1_VARIANT_001"
+                },
+                "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+                "retrieval_performed": false
+            },
+            "population": {
+                "agent_name": "Population Evidence Agent",
+                "agent_status": "evidence_extracted",
+                "source_file": "population_evidence_source",
+                "source_record_count": 1,
+                "source_record": {
+                    "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+                    "GIDB_ID": "SYNTHETIC_RECORD_001",
+                    "SYMBOL": "BRCA1",
+                    "HGVSc": "SYNTHETIC_ANNOTATION",
+                    "HGVSp": "SYNTHETIC_ANNOTATION",
+                    "genomeindia_af": 0.0001,
+                    "genomeindia_ac": 2,
+                    "genomeindia_an": 20000,
+                    "retrieval_status": "synthetic_demo",
+                    "exome_af": 0.0001,
+                    "exome_ac": 0.5,
+                    "exome_an": 0.5,
+                    "genome_af": null,
+                    "genome_ac": null,
+                    "genome_an": null,
+                    "sas_exome_af": 0.0001,
+                    "sas_genome_af": null,
+                    "genomeindia_status": "synthetic_demo",
+                    "gnomad_status": "synthetic_demo"
+                },
+                "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+                "retrieval_performed": false
+            },
+            "functional": {
+                "agent_name": "Functional Evidence Agent",
+                "agent_status": "evidence_extracted",
+                "source_file": "functional_evidence_source",
+                "source_record_count": 1,
+                "source_record": {
+                    "GIDB_ID": "SYNTHETIC_RECORD_001",
+                    "CHROM": "SYNTHETIC_CHROMOSOME",
+                    "POS": 1,
+                    "REF": "A",
+                    "ALT": "G",
+                    "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+                    "gene": "BRCA1",
+                    "consequence": "synthetic_prediction",
+                    "impact": "SYNTHETIC_DEMO_VALUE",
+                    "hgvsc": "SYNTHETIC_ANNOTATION",
+                    "hgvsp": "SYNTHETIC_ANNOTATION",
+                    "transcript_id": null,
+                    "protein_position": null,
+                    "amino_acid_change": null,
+                    "sift_score": null,
+                    "sift_prediction": null,
+                    "polyphen_score": null,
+                    "polyphen_prediction": null,
+                    "splice_prediction": null,
+                    "annotation_source": "SYNTHETIC_DEMO_VALUE",
+                    "annotation_status": "synthetic_demo",
+                    "vep_transcript_id": "SYNTHETIC_TRANSCRIPT",
+                    "vep_protein_id": "SYNTHETIC_PROTEIN",
+                    "vep_exon": "SYNTHETIC_DEMO_VALUE",
+                    "vep_intron": null,
+                    "vep_protein_start": 0.5,
+                    "vep_protein_end": 0.5,
+                    "vep_amino_acids": "SYNTHETIC_DEMO_VALUE",
+                    "vep_codons": "SYNTHETIC_DEMO_VALUE",
+                    "vep_canonical": 0.5,
+                    "vep_sift_prediction": "synthetic_prediction",
+                    "vep_sift_score": 0.5,
+                    "vep_polyphen_prediction": "synthetic_prediction",
+                    "vep_polyphen_score": 0.5,
+                    "vep_annotation_status": "synthetic_demo"
+                },
+                "variant_id": "SYNTHETIC_BRCA1_VARIANT_001",
+                "retrieval_performed": false
+            }
+        }
+    }
+}
