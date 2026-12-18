@@ -1,0 +1,921 @@
+{
+  "variant": {
+    "gene": "BRCA2",
+    "hgvs": "c.5946del",
+    "transcript": "ENST00000380152",
+    "case_id": "BRCA2_c.5946del"
+  },
+  "run_timestamp_utc": "2026-12-18T08:38:27.619024+00:00",
+  "retrieval": {
+    "ensembl_vep": {
+      "status": "retrieved",
+      "source": "Ensembl Variant Effect Predictor REST API",
+      "url": "https://rest.ensembl.org/vep/human/hgvs/ENST00000380152:c.5946del",
+      "input": "ENST00000380152:c.5946del",
+      "assembly_name": "GRCh38",
+      "seq_region_name": "13",
+      "start": 32340301,
+      "end": 32340301,
+      "allele_string": "T/-",
+      "most_severe_consequence": "frameshift_variant",
+      "transcript_consequence": {
+        "protein_start": 1982,
+        "variant_allele": "-",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "BRCA2",
+        "impact": "HIGH",
+        "strand": 1,
+        "cdna_start": 6145,
+        "hgnc_id": "HGNC:1101",
+        "cdna_end": 6145,
+        "protein_end": 1982,
+        "cds_end": 5946,
+        "codons": "agT/ag",
+        "cds_start": 5946,
+        "amino_acids": "S/X",
+        "gene_id": "ENSG00000139618",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000380152",
+        "consequence_terms": [
+          "frameshift_variant"
+        ]
+      },
+      "transcript_consequence_count": 14,
+      "raw": {
+        "assembly_name": "GRCh38",
+        "end": 32340301,
+        "start": 32340301,
+        "strand": 1,
+        "seq_region_name": "13",
+        "allele_string": "T/-",
+        "transcript_consequences": [
+          {
+            "protein_start": 1982,
+            "variant_allele": "-",
+            "gene_symbol_source": "HGNC",
+            "gene_symbol": "BRCA2",
+            "impact": "HIGH",
+            "strand": 1,
+            "cdna_start": 6145,
+            "hgnc_id": "HGNC:1101",
+            "cdna_end": 6145,
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "codons": "agT/ag",
+            "cds_start": 5946,
+            "amino_acids": "S/X",
+            "gene_id": "ENSG00000139618",
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000380152",
+            "consequence_terms": [
+              "frameshift_variant"
+            ]
+          },
+          {
+            "cdna_start": 6145,
+            "hgnc_id": "HGNC:1101",
+            "cdna_end": 6145,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "protein_start": 1982,
+            "gene_symbol": "BRCA2",
+            "strand": 1,
+            "impact": "HIGH",
+            "gene_id": "ENSG00000139618",
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "consequence_terms": [
+              "frameshift_variant",
+              "NMD_transcript_variant"
+            ],
+            "biotype": "nonsense_mediated_decay",
+            "transcript_id": "ENST00000470094",
+            "cds_end": 5946,
+            "protein_end": 1982,
+            "codons": "agT/ag"
+          },
+          {
+            "cds_start": 5946,
+            "amino_acids": "S/X",
+            "gene_id": "ENSG00000139618",
+            "transcript_id": "ENST00000528762",
+            "biotype": "nonsense_mediated_decay",
+            "consequence_terms": [
+              "frameshift_variant",
+              "NMD_transcript_variant"
+            ],
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "codons": "agT/ag",
+            "hgnc_id": "HGNC:1101",
+            "cdna_start": 6145,
+            "cdna_end": 6145,
+            "protein_start": 1982,
+            "variant_allele": "-",
+            "gene_symbol_source": "HGNC",
+            "impact": "HIGH",
+            "strand": 1,
+            "gene_symbol": "BRCA2"
+          },
+          {
+            "hgnc_id": "HGNC:1101",
+            "cdna_start": 6144,
+            "cdna_end": 6144,
+            "protein_start": 1859,
+            "variant_allele": "-",
+            "gene_symbol_source": "HGNC",
+            "impact": "HIGH",
+            "strand": 1,
+            "gene_symbol": "BRCA2",
+            "amino_acids": "S/X",
+            "cds_start": 5577,
+            "gene_id": "ENSG00000139618",
+            "transcript_id": "ENST00000530893",
+            "biotype": "protein_coding",
+            "consequence_terms": [
+              "frameshift_variant"
+            ],
+            "protein_end": 1859,
+            "cds_end": 5577,
+            "codons": "agT/ag"
+          },
+          {
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000544455",
+            "consequence_terms": [
+              "frameshift_variant"
+            ],
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "gene_id": "ENSG00000139618",
+            "codons": "agT/ag",
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "cdna_end": 6045,
+            "cdna_start": 6045,
+            "hgnc_id": "HGNC:1101",
+            "gene_symbol": "BRCA2",
+            "impact": "HIGH",
+            "strand": 1,
+            "protein_start": 1982,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-"
+          },
+          {
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "gene_id": "ENSG00000139618",
+            "transcript_id": "ENST00000614259",
+            "biotype": "nonsense_mediated_decay",
+            "consequence_terms": [
+              "frameshift_variant",
+              "NMD_transcript_variant"
+            ],
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "codons": "agT/ag",
+            "cdna_start": 5946,
+            "hgnc_id": "HGNC:1101",
+            "cdna_end": 5946,
+            "protein_start": 1982,
+            "variant_allele": "-",
+            "gene_symbol_source": "HGNC",
+            "impact": "HIGH",
+            "strand": 1,
+            "gene_symbol": "BRCA2"
+          },
+          {
+            "protein_start": 1982,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "gene_symbol": "BRCA2",
+            "impact": "HIGH",
+            "strand": 1,
+            "cdna_start": 6145,
+            "hgnc_id": "HGNC:1101",
+            "cdna_end": 6145,
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "codons": "agT/ag",
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "gene_id": "ENSG00000139618",
+            "biotype": "nonsense_mediated_decay",
+            "transcript_id": "ENST00000665585",
+            "consequence_terms": [
+              "frameshift_variant",
+              "NMD_transcript_variant"
+            ]
+          },
+          {
+            "cdna_start": 6145,
+            "hgnc_id": "HGNC:1101",
+            "cdna_end": 6145,
+            "protein_start": 1982,
+            "variant_allele": "-",
+            "gene_symbol_source": "HGNC",
+            "gene_symbol": "BRCA2",
+            "impact": "HIGH",
+            "strand": 1,
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "gene_id": "ENSG00000139618",
+            "biotype": "nonsense_mediated_decay",
+            "transcript_id": "ENST00000666593",
+            "consequence_terms": [
+              "frameshift_variant",
+              "NMD_transcript_variant"
+            ],
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "codons": "agT/ag"
+          },
+          {
+            "cdna_end": 6071,
+            "cdna_start": 6071,
+            "hgnc_id": "HGNC:1101",
+            "strand": 1,
+            "impact": "HIGH",
+            "gene_symbol": "BRCA2",
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "protein_start": 1982,
+            "consequence_terms": [
+              "frameshift_variant"
+            ],
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000680887",
+            "gene_id": "ENSG00000139618",
+            "cds_start": 5946,
+            "amino_acids": "S/X",
+            "codons": "agT/ag",
+            "cds_end": 5946,
+            "protein_end": 1982
+          },
+          {
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "gene_id": "ENSG00000139618",
+            "transcript_id": "ENST00000700202",
+            "biotype": "protein_coding",
+            "consequence_terms": [
+              "frameshift_variant"
+            ],
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "codons": "agT/ag",
+            "hgnc_id": "HGNC:1101",
+            "cdna_start": 6157,
+            "cdna_end": 6157,
+            "protein_start": 1982,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "impact": "HIGH",
+            "strand": 1,
+            "gene_symbol": "BRCA2"
+          },
+          {
+            "impact": "MODIFIER",
+            "strand": 1,
+            "gene_symbol": "BRCA2",
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "cdna_end": 6153,
+            "transcript_id": "ENST00000713677",
+            "biotype": "nonsense_mediated_decay",
+            "consequence_terms": [
+              "3_prime_UTR_variant",
+              "NMD_transcript_variant"
+            ],
+            "hgnc_id": "HGNC:1101",
+            "cdna_start": 6153,
+            "gene_id": "ENSG00000139618"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "protein_start": 1982,
+            "strand": 1,
+            "impact": "HIGH",
+            "gene_symbol": "BRCA2",
+            "hgnc_id": "HGNC:1101",
+            "cdna_start": 6157,
+            "cdna_end": 6157,
+            "cds_end": 5946,
+            "protein_end": 1982,
+            "codons": "agT/ag",
+            "gene_id": "ENSG00000139618",
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "consequence_terms": [
+              "frameshift_variant"
+            ],
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000713678"
+          },
+          {
+            "cds_end": 5946,
+            "protein_end": 1982,
+            "codons": "agT/ag",
+            "gene_id": "ENSG00000139618",
+            "amino_acids": "S/X",
+            "cds_start": 5946,
+            "consequence_terms": [
+              "frameshift_variant",
+              "NMD_transcript_variant"
+            ],
+            "transcript_id": "ENST00000713679",
+            "biotype": "nonsense_mediated_decay",
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "protein_start": 1982,
+            "gene_symbol": "BRCA2",
+            "strand": 1,
+            "impact": "HIGH",
+            "cdna_start": 6145,
+            "hgnc_id": "HGNC:1101",
+            "cdna_end": 6145
+          },
+          {
+            "impact": "HIGH",
+            "strand": 1,
+            "gene_symbol": "BRCA2",
+            "protein_start": 1982,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "-",
+            "cdna_end": 6157,
+            "hgnc_id": "HGNC:1101",
+            "cdna_start": 6157,
+            "codons": "agT/ag",
+            "protein_end": 1982,
+            "cds_end": 5946,
+            "transcript_id": "ENST00000713680",
+            "biotype": "protein_coding",
+            "consequence_terms": [
+              "frameshift_variant"
+            ],
+            "cds_start": 5946,
+            "amino_acids": "S/X",
+            "gene_id": "ENSG00000139618"
+          }
+        ],
+        "colocated_variants": [
+          {
+            "strand": 1,
+            "allele_string": "HGMD_MUTATION",
+            "phenotype_or_disease": 1,
+            "end": 32340301,
+            "start": 32340301,
+            "seq_region_name": "13",
+            "id": "CD126349"
+          },
+          {
+            "id": "CD961857",
+            "strand": 1,
+            "allele_string": "HGMD_MUTATION",
+            "phenotype_or_disease": 1,
+            "end": 32340301,
+            "start": 32340301,
+            "seq_region_name": "13"
+          },
+          {
+            "id": "CD994374",
+            "strand": 1,
+            "phenotype_or_disease": 1,
+            "allele_string": "HGMD_MUTATION",
+            "start": 32340301,
+            "end": 32340301,
+            "seq_region_name": "13"
+          },
+          {
+            "seq_region_name": "13",
+            "end": 32340301,
+            "start": 32340301,
+            "allele_string": "COSMIC_MUTATION",
+            "phenotype_or_disease": 1,
+            "strand": 1,
+            "var_synonyms": {
+              "COSMIC": [
+                "COSM26515"
+              ]
+            },
+            "id": "COSV66447676",
+            "somatic": 1
+          },
+          {
+            "clin_sig_allele": ":not_provided;:pathogenic;:risk_factor",
+            "start": 32340301,
+            "end": 32340301,
+            "pubmed": [
+              25741868,
+              22703879,
+              26467025,
+              22006311,
+              26893716,
+              25452441,
+              20104584,
+              18607349,
+              23469205,
+              24884479,
+              15695382,
+              8524414,
+              20736950,
+              21324516,
+              22009639,
+              23199084,
+              26295337,
+              14559878,
+              16168118,
+              8673091,
+              16825431,
+              22430266,
+              8075631,
+              8673092,
+              8841191,
+              8841192,
+              9145676,
+              10570174,
+              12473589,
+              14576434,
+              15994883,
+              17591843,
+              19188187,
+              20216074,
+              20301425,
+              20887823,
+              23658460,
+              26180923,
+              28033382,
+              10417300,
+              31658756,
+              32109416,
+              28944232,
+              32546831,
+              35393538,
+              37047678,
+              30113427,
+              33747920,
+              34660253,
+              35464868,
+              36230495,
+              36171877,
+              32438681,
+              38147532,
+              38156855,
+              38785549,
+              38918649,
+              39438716,
+              40002208,
+              40766138,
+              40158114,
+              40433050
+            ],
+            "seq_region_name": "13",
+            "strand": 1,
+            "clin_sig_ref_allele": "T",
+            "phenotype_or_disease": 1,
+            "clin_sig": [
+              "not_provided",
+              "pathogenic",
+              "risk_factor"
+            ],
+            "allele_string": "T/-",
+            "frequencies": {
+              "-": {
+                "gnomade": 0.0001361,
+                "gnomadg_fin": 0,
+                "gnomade_fin": 0,
+                "gnomade_remaining": 0.0005134,
+                "gnomadg_amr": 0,
+                "gnomadg_remaining": 0,
+                "gnomade_mid": 0,
+                "gnomadg": 0.0001709,
+                "gnomadg_nfe": 8.823e-05,
+                "gnomade_asj": 0.005281,
+                "gnomade_eas": 0,
+                "gnomade_afr": 2.988e-05,
+                "gnomadg_ami": 0,
+                "gnomade_amr": 0,
+                "gnomadg_asj": 0.00577,
+                "gnomadg_sas": 0,
+                "gnomadg_eas": 0,
+                "gnomadg_afr": 0,
+                "gnomadg_mid": 0,
+                "gnomade_sas": 0,
+                "gnomade_nfe": 2.608e-05
+              }
+            },
+            "var_synonyms": {
+              "PhenCode": [
+                "FANCD1:c.5946delT"
+              ],
+              "ClinVar": [
+                "RCV004566711",
+                "RCV005007837",
+                "RCV000768632",
+                "RCV000785226",
+                "RCV001535431",
+                "RCV003128125",
+                "RCV000414179",
+                "RCV000009912",
+                "RCV000009911",
+                "RCV000009910",
+                "VCV000009325",
+                "RCV000367838",
+                "RCV000212245",
+                "RCV000044800",
+                "RCV000034451",
+                "RCV000129627"
+              ],
+              "OMIM": [
+                600185.0005,
+                600185.0009
+              ]
+            },
+            "id": "rs80359550"
+          }
+        ],
+        "most_severe_consequence": "frameshift_variant",
+        "id": "ENST00000380152:c.5946del",
+        "input": "ENST00000380152:c.5946del"
+      }
+    },
+    "clinvar": {
+      "status": "records_found",
+      "search": {
+        "status": "records_found",
+        "search_queries": [
+          "BRCA2[gene] AND \"c.5946del\""
+        ],
+        "record_ids": [
+          "9325"
+        ]
+      },
+      "records": [
+        {
+          "uid": "9325",
+          "accession": "VCV000009325.174",
+          "title": "NM_000059.4(BRCA2):c.5946del (p.Ser1982fs)",
+          "clinical_assertions": [
+            {
+              "description": "Pathogenic",
+              "classification": "Pathogenic",
+              "review_status": "reviewed by expert panel",
+              "last_evaluated": "2024/06/11 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Pathogenic",
+              "classification": "Pathogenic",
+              "review_status": "reviewed by expert panel",
+              "last_evaluated": "2024/06/11 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000013.11:32340300:T:",
+          "molecular_consequence": [
+            "frameshift variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Pathogenic",
+          "review_status": "reviewed by expert panel",
+          "last_evaluated": "2024/06/11 00:00",
+          "uid": "9325",
+          "accession": "VCV000009325.174"
+        }
+      ],
+      "errors": [],
+      "source": "NCBI ClinVar ESummary"
+    },
+    "gnomad": {
+      "status": "variant_not_found",
+      "dataset": "gnomad_r4",
+      "variant_id": null,
+      "exomes": null,
+      "genomes": null,
+      "error": "No matching variant was returned by gnomAD r4 for the tested allele representations. This does not mean allele frequency is zero.",
+      "lookup_attempts": [
+        {
+          "variant_id": "13-32340301-T--",
+          "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+        },
+        {
+          "variant_id": "13-32340301---T",
+          "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+        }
+      ]
+    },
+    "europe_pmc": {
+      "status": "retrieved",
+      "search_statuses": [
+        {
+          "kind": "exact_variant",
+          "query": "\"c.5946del\" AND BRCA2",
+          "error": "Request failed"
+        },
+        {
+          "kind": "transcript_variant",
+          "query": "\"c.5946del\" AND \"ENST00000380152\"",
+          "error": "Request failed"
+        },
+        {
+          "kind": "gene_context",
+          "query": "BRCA2 AND (splicing OR intronic OR \"RNA assay\")",
+          "error": "Request failed"
+        }
+      ],
+      "records": [],
+      "variant_specific_records": [],
+      "gene_context_records": []
+    }
+  },
+  "agents": {
+    "clinical": {
+      "agent": "Clinical Evidence Agent",
+      "status": "records_found",
+      "records": [
+        {
+          "uid": "9325",
+          "accession": "VCV000009325.174",
+          "title": "NM_000059.4(BRCA2):c.5946del (p.Ser1982fs)",
+          "clinical_assertions": [
+            {
+              "description": "Pathogenic",
+              "classification": "Pathogenic",
+              "review_status": "reviewed by expert panel",
+              "last_evaluated": "2024/06/11 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Pathogenic",
+              "classification": "Pathogenic",
+              "review_status": "reviewed by expert panel",
+              "last_evaluated": "2024/06/11 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000013.11:32340300:T:",
+          "molecular_consequence": [
+            "frameshift variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Pathogenic",
+          "review_status": "reviewed by expert panel",
+          "last_evaluated": "2024/06/11 00:00",
+          "uid": "9325",
+          "accession": "VCV000009325.174"
+        }
+      ],
+      "findings": [
+        "ClinVar returned classification assertions; review status is retained per assertion."
+      ],
+      "evidence_gaps": [],
+      "human_review_required": true,
+      "pathogenicity_assigned": false
+    },
+    "population": {
+      "agent": "Population Evidence Agent",
+      "status": "variant_not_found",
+      "gnomad": {
+        "status": "variant_not_found",
+        "dataset": "gnomad_r4",
+        "variant_id": null,
+        "exomes": null,
+        "genomes": null,
+        "error": "No matching variant was returned by gnomAD r4 for the tested allele representations. This does not mean allele frequency is zero.",
+        "lookup_attempts": [
+          {
+            "variant_id": "13-32340301-T--",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          },
+          {
+            "variant_id": "13-32340301---T",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          }
+        ]
+      },
+      "genomeindia": {
+        "status": "not_configured",
+        "allele_frequency": null
+      },
+      "findings": [
+        "gnomAD frequencies are population observations, not pathogenicity classifications."
+      ],
+      "evidence_gaps": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "human_review_required": true
+    },
+    "functional": {
+      "agent": "Functional Evidence Agent",
+      "status": "retrieved",
+      "consequence_terms": [
+        "frameshift_variant"
+      ],
+      "impact": "HIGH",
+      "transcript_id": "ENST00000380152",
+      "hgvsc": null,
+      "hgvsp": null,
+      "protein_start": 1982,
+      "amino_acids": "S/X",
+      "sift_prediction": null,
+      "sift_score": null,
+      "polyphen_prediction": null,
+      "polyphen_score": null,
+      "spliceai": null,
+      "experimental_functional_evidence": "not retrieved",
+      "findings": [
+        "Ensembl VEP annotation is computational annotation, not an experimental functional assay."
+      ],
+      "evidence_gaps": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "human_review_required": true
+    },
+    "literature": {
+      "agent": "Literature Evidence Agent",
+      "status": "retrieved",
+      "retrieval_performed": null,
+      "variant_specific_records": [],
+      "gene_context_records": [],
+      "citation_verification_performed": false,
+      "evidence_gaps": [
+        "No exact-variant literature record found by the configured searches.",
+        "No gene-context literature record found by the configured searches."
+      ],
+      "human_review_required": true
+    }
+  },
+  "synthesis": {
+    "agent": "Evidence Synthesis Agent",
+    "status": "synthesis_completed",
+    "variant": {
+      "gene": "BRCA2",
+      "hgvs": "c.5946del",
+      "transcript": "ENST00000380152",
+      "case_id": "BRCA2_c.5946del"
+    },
+    "module_status": {
+      "clinical": "records_found",
+      "population": "variant_not_found",
+      "functional": "retrieved",
+      "literature": "retrieved"
+    },
+    "clinical_evidence": {
+      "agent": "Clinical Evidence Agent",
+      "status": "records_found",
+      "records": [
+        {
+          "uid": "9325",
+          "accession": "VCV000009325.174",
+          "title": "NM_000059.4(BRCA2):c.5946del (p.Ser1982fs)",
+          "clinical_assertions": [
+            {
+              "description": "Pathogenic",
+              "classification": "Pathogenic",
+              "review_status": "reviewed by expert panel",
+              "last_evaluated": "2024/06/11 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Pathogenic",
+              "classification": "Pathogenic",
+              "review_status": "reviewed by expert panel",
+              "last_evaluated": "2024/06/11 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000013.11:32340300:T:",
+          "molecular_consequence": [
+            "frameshift variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Pathogenic",
+          "review_status": "reviewed by expert panel",
+          "last_evaluated": "2024/06/11 00:00",
+          "uid": "9325",
+          "accession": "VCV000009325.174"
+        }
+      ],
+      "findings": [
+        "ClinVar returned classification assertions; review status is retained per assertion."
+      ],
+      "evidence_gaps": [],
+      "human_review_required": true,
+      "pathogenicity_assigned": false
+    },
+    "population_evidence": {
+      "agent": "Population Evidence Agent",
+      "status": "variant_not_found",
+      "gnomad": {
+        "status": "variant_not_found",
+        "dataset": "gnomad_r4",
+        "variant_id": null,
+        "exomes": null,
+        "genomes": null,
+        "error": "No matching variant was returned by gnomAD r4 for the tested allele representations. This does not mean allele frequency is zero.",
+        "lookup_attempts": [
+          {
+            "variant_id": "13-32340301-T--",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          },
+          {
+            "variant_id": "13-32340301---T",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          }
+        ]
+      },
+      "genomeindia": {
+        "status": "not_configured",
+        "allele_frequency": null
+      },
+      "findings": [
+        "gnomAD frequencies are population observations, not pathogenicity classifications."
+      ],
+      "evidence_gaps": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "human_review_required": true
+    },
+    "functional_evidence": {
+      "agent": "Functional Evidence Agent",
+      "status": "retrieved",
+      "consequence_terms": [
+        "frameshift_variant"
+      ],
+      "impact": "HIGH",
+      "transcript_id": "ENST00000380152",
+      "hgvsc": null,
+      "hgvsp": null,
+      "protein_start": 1982,
+      "amino_acids": "S/X",
+      "sift_prediction": null,
+      "sift_score": null,
+      "polyphen_prediction": null,
+      "polyphen_score": null,
+      "spliceai": null,
+      "experimental_functional_evidence": "not retrieved",
+      "findings": [
+        "Ensembl VEP annotation is computational annotation, not an experimental functional assay."
+      ],
+      "evidence_gaps": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "human_review_required": true
+    },
+    "literature_evidence": {
+      "agent": "Literature Evidence Agent",
+      "status": "retrieved",
+      "retrieval_performed": null,
+      "variant_specific_records": [],
+      "gene_context_records": [],
+      "citation_verification_performed": false,
+      "evidence_gaps": [
+        "No exact-variant literature record found by the configured searches.",
+        "No gene-context literature record found by the configured searches."
+      ],
+      "human_review_required": true
+    },
+    "evidence_gaps_by_module": {
+      "clinical": [],
+      "population": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "functional": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "literature": [
+        "No exact-variant literature record found by the configured searches.",
+        "No gene-context literature record found by the configured searches."
+      ]
+    },
+    "evidence_conflicts": [],
+    "interpretation": {
+      "clinical_classification_assigned": false,
+      "pathogenicity_assigned": false,
+      "human_review_required": true
+    },
+    "limitations": [
+      "No pathogenicity classification is assigned.",
+      "Population frequency is not clinical evidence of pathogenicity.",
+      "VEP predictions are not experimental functional assays.",
+      "Literature search hits require full-text relevance review.",
+      "GenomeIndia is not integrated; South Asian gnomAD is not India-specific."
+    ]
+  }
+}

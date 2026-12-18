@@ -1,0 +1,3260 @@
+{
+  "variant": {
+    "gene": "BRCA1",
+    "hgvs": "c.5193+15T>A",
+    "transcript": "ENST00000357654",
+    "case_id": "BRCA1_c.5193_plus_15T_A"
+  },
+  "run_timestamp_utc": "2026-12-18T08:26:30.753928+00:00",
+  "retrieval": {
+    "ensembl_vep": {
+      "status": "retrieved",
+      "source": "Ensembl Variant Effect Predictor REST API",
+      "url": "https://rest.ensembl.org/vep/human/hgvs/ENST00000357654:c.5193+15T%3EA",
+      "input": "ENST00000357654:c.5193+15T>A",
+      "assembly_name": "GRCh38",
+      "seq_region_name": "17",
+      "start": 43063318,
+      "end": 43063318,
+      "allele_string": "T/A",
+      "most_severe_consequence": "intron_variant",
+      "transcript_consequence": {
+        "gene_symbol": "BRCA1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": -1,
+        "variant_allele": "A",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1100",
+        "gene_id": "ENSG00000012048",
+        "transcript_id": "ENST00000357654",
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding"
+      },
+      "transcript_consequence_count": 45,
+      "raw": {
+        "seq_region_name": "17",
+        "assembly_name": "GRCh38",
+        "end": 43063318,
+        "id": "ENST00000357654:c.5193+15T>A",
+        "strand": -1,
+        "colocated_variants": [
+          {
+            "end": 43063318,
+            "seq_region_name": "17",
+            "start": 43063318,
+            "clin_sig_allele": "T:likely_benign",
+            "strand": 1,
+            "clin_sig_ref_allele": "A",
+            "var_synonyms": {
+              "ClinVar": [
+                "RCV001194350",
+                "RCV001076979",
+                "VCV000868143",
+                "RCV001072474",
+                "VCV000865120",
+                "RCV001072473",
+                "VCV000865119",
+                "RCV001506471"
+              ]
+            },
+            "allele_string": "A/C/G/T",
+            "id": "rs2051850619",
+            "phenotype_or_disease": 1,
+            "clin_sig": [
+              "likely_benign"
+            ]
+          }
+        ],
+        "start": 43063318,
+        "most_severe_consequence": "intron_variant",
+        "input": "ENST00000357654:c.5193+15T>A",
+        "allele_string": "T/A",
+        "transcript_consequences": [
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000352993",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000357654",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant",
+              "NMD_transcript_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000461221",
+            "gene_id": "ENSG00000012048",
+            "biotype": "nonsense_mediated_decay"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000461574",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000468300",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding"
+          },
+          {
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000470026",
+            "gene_id": "ENSG00000012048"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000471181",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000472490",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "retained_intron",
+            "consequence_terms": [
+              "downstream_gene_variant"
+            ],
+            "strand": -1,
+            "distance": 3956,
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000473961",
+            "biotype": "protein_coding"
+          },
+          {
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "transcript_id": "ENST00000476777",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding"
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "transcript_id": "ENST00000477152",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000478531",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000484087",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000489037",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000491747",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000493795",
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000493919",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000494123",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000497488",
+            "gene_id": "ENSG00000012048",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "transcript_id": "ENST00000586385",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding"
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000591534",
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000591849",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000618469",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000634433",
+            "gene_id": "ENSG00000012048",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000644379",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding"
+          },
+          {
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000644555",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000652672",
+            "gene_id": "ENSG00000012048",
+            "biotype": "protein_coding"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000713676",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A"
+          },
+          {
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000899954",
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000921914",
+            "gene_id": "ENSG00000012048",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00000921915",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000921916",
+            "biotype": "protein_coding"
+          },
+          {
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000945268"
+          },
+          {
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000945269"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001010568",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A"
+          },
+          {
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "transcript_id": "ENST00001010569",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "biotype": "protein_coding",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00001076718",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076719",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076720",
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076721",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "transcript_id": "ENST00001076722",
+            "gene_id": "ENSG00000012048",
+            "biotype": "protein_coding"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076723",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "nonsense_mediated_decay",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant",
+              "NMD_transcript_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A"
+          },
+          {
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076724",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "variant_allele": "A",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076725",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "strand": -1,
+            "variant_allele": "A",
+            "impact": "MODIFIER"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001136804",
+            "hgnc_id": "HGNC:1100",
+            "biotype": "protein_coding",
+            "strand": -1,
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "impact": "MODIFIER",
+            "variant_allele": "A"
+          }
+        ]
+      }
+    },
+    "clinvar": {
+      "status": "records_found",
+      "search": {
+        "status": "records_found",
+        "search_queries": [
+          "BRCA1[gene] AND \"c.5193+15T>A\""
+        ],
+        "record_ids": [
+          "868143"
+        ]
+      },
+      "records": [
+        {
+          "uid": "868143",
+          "accession": "VCV000868143.22",
+          "title": "NM_007294.4(BRCA1):c.5193+15T>A",
+          "clinical_assertions": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000017.11:43063317:A:T",
+          "molecular_consequence": [
+            "intron variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Likely benign",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "last_evaluated": "2024/12/17 00:00",
+          "uid": "868143",
+          "accession": "VCV000868143.22"
+        }
+      ],
+      "errors": [],
+      "source": "NCBI ClinVar ESummary"
+    },
+    "gnomad": {
+      "status": "retrieval_error",
+      "dataset": "gnomad_r4",
+      "variant_id": null,
+      "exomes": null,
+      "genomes": null,
+      "error": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+    },
+    "europe_pmc": {
+      "status": "retrieved",
+      "search_statuses": [
+        {
+          "kind": "exact_variant",
+          "query": "\"c.5193+15T>A\" AND BRCA1",
+          "hit_count": 0
+        },
+        {
+          "kind": "transcript_variant",
+          "query": "\"c.5193+15T>A\" AND \"ENST00000357654\"",
+          "hit_count": 0
+        },
+        {
+          "kind": "gene_context",
+          "query": "BRCA1 AND (splicing OR intronic OR \"RNA assay\")",
+          "hit_count": 14331
+        }
+      ],
+      "records": [
+        {
+          "search_kind": "gene_context",
+          "title": "Disrupting the Transcriptome: How Dysregulated Alternative Splicing of Canonical Tumor Suppressor Genes Enhances Tumorigenesis.",
+          "authorString": "Joniec EA, Fisher ME, Shoemaker R, Lee DF.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43173964",
+          "doi": "10.3390/cancers18233915",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Evidence-based recommendations for application of construct-based splicing data in clinical variant classification.",
+          "authorString": "Canson DM, Wiggins GAR, Velasco-Sampedro EA, Pearson JF, Walker LC, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43010041",
+          "doi": "10.1186/s13073-026-01746-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The role of non-coding variants in hereditary cancer syndromes: mechanistic insights and clinical implications.",
+          "authorString": "Bosco S, Beniwal SS, Gurram YS, Shaikh MA, Ribeiro da Costa REA, Rawat A, Jeong Y, Çelik EÖ, Mwaanga C, Mishra A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42433780",
+          "doi": "10.1097/ms9.0000000000005190",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Study of P53 in Multiple Myeloma Patients by the Combination of Target Multilayer Analysis.",
+          "authorString": "De Ramón C, Rojas EA, Misiewicz-Krzeminska I, García-Álvarez M, Cuadrado M, Cristobal-Vargas S, Cardona-Benavides IJ, Isidro I, Calasanz MJ, Alcoceba M, García-Sanz R, Rosiñol L, Martínez-López J, Bladé J, Lahuerta Juan J, San Miguel JF, Mateos MV, Gutiérrez NC, Corchete LA.",
+          "journalTitle": null,
+          "pubYear": "2027",
+          "pmid": "43165284",
+          "doi": "10.1002/hon.70299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and Computational Analysis of &lt;i&gt;BRCA1&lt;/i&gt; Variants in Mexican Women from Jalisco, Mexico, with Breast and Ovarian Cancer.",
+          "authorString": "Gallegos-Arreola MP, Garibaldi-Ríos AF, Dávalos-Rodríguez IP, Magaña-Torres MT, Figuera LE, Zúñiga-González GM, Gómez-Meda BC, Torres-Mendoza BM, Villegas-Pacheco R, Gómez-Cerda R, Cárdenas-Valdez JC, Meza-Chavolla SO, Rosales-Reynoso MA, Ángeles-Bueno WG, Gómez-Villegas MJ, Espinoza DDRP, García-Ortiz JE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42646584",
+          "doi": "10.3390/medsci14040450",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics.",
+          "authorString": "Calandra N, Mereu E, Ogliara P, Casalis Cavalchini G, Giachino DF, Parasiliti Caprino M, Gai G, Mussa A, Vallero S, Grosso E, Zonta A, Fagioli F, Ruggiu M, Pasini B, Piva R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42642213",
+          "doi": "10.1136/jmg-2026-111675",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;paRDal&lt;/i&gt;: bioinformatics framework for a parallel RNA and DNA NGS analysis in hereditary cancer diagnostics.",
+          "authorString": "Matejkova K, Nehasil P, Kleiblova P, Ptackova T, Cerna M, Just P, Vit O, Zemankova P, Giertlova M, Janatova M, Soukupova J, Brorson IS, Kleibl Z.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42979107",
+          "doi": "10.3389/fbinf.2026.1944540",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Long-Read Nanopore Sequencing Enhances BRCA1/2 Variant Detection Compared with Ion Torrent Analysis.",
+          "authorString": "El Makhzen N, El Hejjioui B, ElMakhzen B, Bouramtane A, Bennis S, Bouguenouch L, Abriel H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42320755",
+          "doi": "10.1016/j.jmoldx.2026.06.001",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in Drug-Induced Cardiotoxicity: Roles, Mechanisms, and Therapeutic Potential.",
+          "authorString": "Leng K, Yang Z, Shi L, Sun Z, Gu M, Tang N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42900022",
+          "doi": "10.1002/jbt.71143",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Next-generation sequencing-based characterization of BRCA1/2 variants across multiple tumor types in Vietnamese patients.",
+          "authorString": "Nguyen HT, Vu MD, Nguyen DD, Dinh PN, Hoang VQ, Bui LN, Nguyen DT, Do PH, Tong TO, Nguyen VH, Han TT, Ha ST, Do HD, Ly TT, Nguyen VN.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42464142",
+          "doi": "10.1186/s12885-026-16085-0",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity.",
+          "authorString": "Dace P, Forrester NM, Zanti M, Cubitt L, Terwagne C, Buckley M, van Veen EM, Wilson TS, Scaffidi P, Michailidou K, Findlay GM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43015421",
+          "doi": "10.1038/s41588-026-02832-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reciprocal control of genome instability and RNA processing in cancer: Mechanisms and therapeutic opportunities.",
+          "authorString": "Grieco M, Giugliano F, Guccione E, Vitale I, Cereda M.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42993846",
+          "doi": "10.1126/sciadv.aei7541",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exome-based cancer driver gene comprehensive testing can provide a genetic diagnosis for individuals with triple-negative breast cancer.",
+          "authorString": "Alzate D, Sánchez AY, Pacheco Y, Isaza Ruget M, Sánchez R, Castillo C, Parra-López CA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42636242",
+          "doi": "10.1371/journal.pone.0356762",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Sequencing approaches in hereditary cancer testing: strengths, limitations and future directions.",
+          "authorString": "Belhadj S, Hatch CJ, LaDuca H, Horton C, Berger SI, Karam R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41851262",
+          "doi": "10.1038/s41431-026-02078-x",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Minigene-based characterization and classification of splice-associated variants in succinate dehydrogenase B.",
+          "authorString": "Köhler A, Baumann AA, Lewis N, Richter A, Richter S, William D, Cruz-García A, Glimm H, Fröhling S, Le Duc D, Schröck E, Jahn A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42711465",
+          "doi": "10.1038/s41698-026-01685-7",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Functional analysis of BRCA1 and BRCA2 splicing variants using a minigene assay.",
+          "authorString": "Yim H, Youn S, Chae SW, Kim Y, Jang J, Cho SI, Lee JS, Seong MW.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41318565",
+          "doi": "10.1186/s40246-025-00853-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "PrEditR: a protein-centric platform for CRISPR-mediated base editor sgRNA design.",
+          "authorString": "Vásquez-Castro F, Sanchez Solis LD, Myers SA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42999912",
+          "doi": "10.1093/bioadv/vbag323",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1/2&lt;/i&gt; variant landscape and clinical correlates in high-risk breast cancer patients from Eastern China.",
+          "authorString": "Gu W, Khan NU, Lei H, Fu J, Xu C, Chen X, Wang XJ, Chen T.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42444819",
+          "doi": "10.3389/fonc.2026.1792634",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Investigating the contribution of rare non-coding variants in BRCA1, BRCA2 and PALB2 to hereditary breast cancer.",
+          "authorString": "Zhao Q, Li N, Marinovic E, McInerny S, Zethoven M, Devereux L, Canson DM, Spurdle AB, Scott RJ, James PA, Campbell IG.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41935071",
+          "doi": "10.1038/s41523-026-00942-z",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Domain-specific Analysis of BRCA1 Variants Revealed Enrichment of G → T and C → A Transversions",
+          "authorString": "Beura PK, Singh J, Satapathy SS, Varma AK, Ray SK.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-8886029/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification of &lt;i&gt;Cis&lt;/i&gt;-Regulatory Elements Involved in Mutually Exclusive Alternative Splicing of Exon 3 in &lt;i&gt;SfGluCl&lt;/i&gt; from &lt;i&gt;Spodoptera frugiperda&lt;/i&gt;.",
+          "authorString": "Lin K, Song Z, Huang Q, Hasnain A, Tang T, Xu W, Amponsah P, Zhao C.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42650092",
+          "doi": "10.3390/genes17080899",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceSelectNet: a hierarchical Transformer-based deep learning model for splice site prediction.",
+          "authorString": "Miyachi Y, Nakai K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42328788",
+          "doi": "10.1093/nar/gkag625",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and functional characterization of the heterozygous LMNA c.1488 + 2T&gt;C splice variant in a Chinese patient with familial partial lipodystrophy type 2.",
+          "authorString": "Chai M, Zhang R, Guo L, Liu H, Yang M, Qu J, Liu F, Zhai Y, Wang W, Zheng H, Yan F, Liu F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43129794",
+          "doi": "10.3389/fgene.2026.1963869",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Nanoimaging, Spectroscopy, and Biosensor Assays for Alternatively Spliced RNA Isoforms in Disease Diagnostics.",
+          "authorString": "Kadam US, Zhou Z, Irudayaraj J, Cho IH, Hong JC.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42959665",
+          "doi": "10.1021/acsomega.6c07239",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Splicing of Homologous Recombination Genes Is Associated with Homologous Recombination Deficiency and Immunoregulatory Phenotypes in Breast Cancer.",
+          "authorString": "Basudan AM, Alshuweishi Y, AlSudais H, Alfhili MA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42940036",
+          "doi": "10.3390/biomedicines14102231",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The SeqSplice multiplexed minigene splicing assay for characterization and quantitation of variant-induced &lt;i&gt;BRCA1&lt;/i&gt; and &lt;i&gt;BRCA2&lt;/i&gt; splice isoforms.",
+          "authorString": "Canson DM, Parsons MT, Moir-Meyer G, Dumenil T, Montalban G, Lin E, McVeigh TP, Davidson AL, Bouckaert SM, Trau M, Korbie D, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40769711",
+          "doi": "10.1101/gr.279557.124",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exploring Genetic Contributions to Prostate Cancer Risk in an Asian Population-Based Study.",
+          "authorString": "Geng JH, Yu CC, Huang CY, Lin VC, Li CY, Wu MT, Chen SC, Bao BY, Huang SP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42415294",
+          "doi": "10.1002/cam4.71971",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.",
+          "authorString": "Schwartzman WE, Rao JS, Widdup L, Schnitzler GR, Jiang J, Gupta RM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43116729",
+          "doi": "10.1038/s41598-026-69604-1",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Decoding proteomic complexity of transcript variants and homologous isoforms for precision therapeutics.",
+          "authorString": "Kum SA, Ha HK, Bae SS.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42957433",
+          "doi": "10.4196/kjpp.26.299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Case Report: Functional validation of a rare variant &lt;i&gt;BRCA1 c.5193 + 2dupT&lt;/i&gt; in a family with cancer history.",
+          "authorString": "Dai G, Wang P, Wang D.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41098700",
+          "doi": "10.3389/fonc.2025.1623700",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants",
+          "authorString": "Zein M, Hassanien AE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.19.767866",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Synthetic ecteinascidins are transcription elongation inhibitors that combine BRCAness induction with DNA break formation to sensitize cancer cells to PARP inhibition",
+          "authorString": "Obid J, Cigrang M, Nogaret M, Capelli C, Hannus A, Ye T, Jung M, Davidson G, Guillén MJ, Avilés P, Ribeiro ML, Cuevas C, Coin F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.26.769447",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Isoforms as Molecular Modulators of Cellular Senescence in Cancer.",
+          "authorString": "García-Heredia JM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42938837",
+          "doi": "10.3390/cancers18203301",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Targeting &lt;i&gt;HORMAD1&lt;/i&gt; splicing enhances MEK inhibitor sensitivity in breast cancers.",
+          "authorString": "Sun C, Luo H, Zhang J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42309673",
+          "doi": "10.1261/rna.081080.126",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Genomic Profiling Reveals the Mutational Spectrum and Clinical Significance of BRCA1/2 and Other Cancer-Susceptibility Genes in Breast Cancer Patients from Southern Tunisia.",
+          "authorString": "Ammous-Boukhris N, Abdelmaksoud-Dammak R, Ben Kridis W, Ben-Ayed-Guerfali D, Guidara S, Feki A, Kamoun H, Khanfir A, Daoud J, Lizard GH, Gargouri A, Mokdad-Gargouri R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42738331",
+          "doi": "10.3390/cancers18172810",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A Landscape of Pathogenic Variants and Genetic Counseling in Hereditary Breast Cancer in Latin America and the Caribbean: A Scoping Review.",
+          "authorString": "Morales S, Palma-Ruiz D, Zúñiga-Venegas L, Romero S, Fernández-Ramires R, Alarcón P, Muñoz-Quezada MT, Celis P, Boidot R, Landeros N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43061322",
+          "doi": "10.1155/humu/2646966",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "CH Mutations in 16,812 Advanced Cancer Patients-Letter.",
+          "authorString": "Antonarakis ES, Nathanson KL, Reiss KA, Pritchard CC, Berchuck JE, Johnson K, Brown DW, Tukachinsky H.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40808404",
+          "doi": "10.1158/1078-0432.ccr-25-0945",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reversion mutations define minimal  <i>BRCA1/2</i>  requirements for therapy resistance",
+          "authorString": "Magraner-Pardo L, Kerrison W, Krastev DB, Alcraft R, Xiao H, Brough R, Song F, Choi S, Gulati A, Rodrigues M, Labidi-Galy I, Pujade-Lauraine E, Ray-Coquard I, Haider S, Pettitt SJ, Tutt ANJ, Lord CJ.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.05.22.727163",
+          "isOpenAccess": "Y",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Integrated RNA-based functional characterization facilitates reclassification of BRCA1/2 variants of uncertain significance in a clinical cancer cohort",
+          "authorString": "Jiang H, Tian J, Zhao Y, Wang B, Guo W, Su X, Zhang H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-10955700/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1&lt;/i&gt; Promoter Methylation Marks a Shared Blood Methylome State in Women with and Without Breast Cancer.",
+          "authorString": "Prajzendanc K, Sokołowska KE, Wojdacz TK, Lubiński J, Gronwald J, Jakubowska A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42942063",
+          "doi": "10.3390/ijms27209289",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Downregulation of GJA1-Derived circ_753 and circ_755 Differentially Modulates miR-182-5p Expression and Breast Cancer-Associated Phenotypes.",
+          "authorString": "Maatouk N, Briand J, Ismael J, Andraos S, Kurdi A, Lelièvre S, Nasr R, Talhouk R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42884092",
+          "doi": "10.3390/ijms27198849",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Generation of functional noncanonical donor splice sites by +2T variants in breast cancer susceptibility genes: impact on clinical interpretation.",
+          "authorString": "Llinares-Burguet I, Sanoguera-Miralles L, Bueno-Martínez E, García-Álvarez A, Valenzuela-Palomo A, Pérez-Segura P, de la Hoya M, Velasco-Sampedro EA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41230741",
+          "doi": "10.1002/path.6497",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Tfcp2l1 recruits Thrap3 to sustain ESC self-renewal via  <i>Jmjd1c</i>  exon-5 splicing and DNA repair choice",
+          "authorString": "Lu W, Wang X, Li Y, Chen P, Zhu Y, Ye S.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.05.764592",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Bridging the Diagnostic Gap in Hereditary Cancers with Simple, Cost-Effective, High-Throughput RNA Splicing Analysis.",
+          "authorString": "Amiot J, Levacher C, Thibaut LM, Lienard G, Vasseur S, Quenez O, Coutant S, Fourneaux S, Charbonnier F, Thorn H, Legros A, Aucouturier C, Castéra L, Leman R, Kasper E, Baert-Desurmont S, Krieger S, Ruminy P, Houdayer C.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40712994",
+          "doi": "10.1016/j.jmoldx.2025.06.003",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Clinical variant interpretation comparing two saturation genome editing-based functional studies for &lt;i&gt;BRCA2&lt;/i&gt;.",
+          "authorString": "Shin JH, Park KS, Kim YG, Jang MA, Jang JH, Kim JW.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42110911",
+          "doi": "10.3389/fgene.2026.1803717",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The HDAC8-U2AF1 Axis Dysregulates DNA Damage-Responsive RNA Splicing and Creates Targetable Vulnerabilities in Acute Myeloid Leukemia.",
+          "authorString": "Zhang L, Fu YH, Hua WK, Chen YC, Nguyen LXT, He X, Guo W, Zhu Y, Tseng CY, Chen Z, Dong H, Zhang L, Zhang B, Stark JM, Li L, Marcucci G, Kuo YH.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42847724",
+          "doi": "10.1158/0008-5472.can-25-5027",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs: from functional mechanisms to diagnostic and therapeutic targets.",
+          "authorString": "Tan L, Qiu R, Wijaya CS, Jin H, Zhu L, Luo J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43108067",
+          "doi": "10.1038/s41392-026-03105-5",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in tumor immunity and immunotherapy of breast cancer.",
+          "authorString": "Jiang Y, Wang YW, Zhang K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42812959",
+          "doi": "10.3389/fimmu.2026.1923329",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The Cholecystokinin-B Receptor as a Candidate Diagnostic Biomarker and Translational Target for Precision Oncology in Pancreatic Cancer.",
+          "authorString": "Smith JP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43026872",
+          "doi": "10.3390/cancers18213551",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A functional landscape for chromosome 17q in neuroblastoma: balancing replication stress and genomic stability.",
+          "authorString": "Hilgert E, Depestel L, Van Roy N, Roberts S, Durinck K, Speleman F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42567898",
+          "doi": "10.1038/s41416-026-03569-w",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        }
+      ],
+      "variant_specific_records": [],
+      "gene_context_records": [
+        {
+          "search_kind": "gene_context",
+          "title": "Disrupting the Transcriptome: How Dysregulated Alternative Splicing of Canonical Tumor Suppressor Genes Enhances Tumorigenesis.",
+          "authorString": "Joniec EA, Fisher ME, Shoemaker R, Lee DF.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43173964",
+          "doi": "10.3390/cancers18233915",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Evidence-based recommendations for application of construct-based splicing data in clinical variant classification.",
+          "authorString": "Canson DM, Wiggins GAR, Velasco-Sampedro EA, Pearson JF, Walker LC, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43010041",
+          "doi": "10.1186/s13073-026-01746-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The role of non-coding variants in hereditary cancer syndromes: mechanistic insights and clinical implications.",
+          "authorString": "Bosco S, Beniwal SS, Gurram YS, Shaikh MA, Ribeiro da Costa REA, Rawat A, Jeong Y, Çelik EÖ, Mwaanga C, Mishra A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42433780",
+          "doi": "10.1097/ms9.0000000000005190",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Study of P53 in Multiple Myeloma Patients by the Combination of Target Multilayer Analysis.",
+          "authorString": "De Ramón C, Rojas EA, Misiewicz-Krzeminska I, García-Álvarez M, Cuadrado M, Cristobal-Vargas S, Cardona-Benavides IJ, Isidro I, Calasanz MJ, Alcoceba M, García-Sanz R, Rosiñol L, Martínez-López J, Bladé J, Lahuerta Juan J, San Miguel JF, Mateos MV, Gutiérrez NC, Corchete LA.",
+          "journalTitle": null,
+          "pubYear": "2027",
+          "pmid": "43165284",
+          "doi": "10.1002/hon.70299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and Computational Analysis of &lt;i&gt;BRCA1&lt;/i&gt; Variants in Mexican Women from Jalisco, Mexico, with Breast and Ovarian Cancer.",
+          "authorString": "Gallegos-Arreola MP, Garibaldi-Ríos AF, Dávalos-Rodríguez IP, Magaña-Torres MT, Figuera LE, Zúñiga-González GM, Gómez-Meda BC, Torres-Mendoza BM, Villegas-Pacheco R, Gómez-Cerda R, Cárdenas-Valdez JC, Meza-Chavolla SO, Rosales-Reynoso MA, Ángeles-Bueno WG, Gómez-Villegas MJ, Espinoza DDRP, García-Ortiz JE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42646584",
+          "doi": "10.3390/medsci14040450",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics.",
+          "authorString": "Calandra N, Mereu E, Ogliara P, Casalis Cavalchini G, Giachino DF, Parasiliti Caprino M, Gai G, Mussa A, Vallero S, Grosso E, Zonta A, Fagioli F, Ruggiu M, Pasini B, Piva R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42642213",
+          "doi": "10.1136/jmg-2026-111675",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;paRDal&lt;/i&gt;: bioinformatics framework for a parallel RNA and DNA NGS analysis in hereditary cancer diagnostics.",
+          "authorString": "Matejkova K, Nehasil P, Kleiblova P, Ptackova T, Cerna M, Just P, Vit O, Zemankova P, Giertlova M, Janatova M, Soukupova J, Brorson IS, Kleibl Z.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42979107",
+          "doi": "10.3389/fbinf.2026.1944540",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Long-Read Nanopore Sequencing Enhances BRCA1/2 Variant Detection Compared with Ion Torrent Analysis.",
+          "authorString": "El Makhzen N, El Hejjioui B, ElMakhzen B, Bouramtane A, Bennis S, Bouguenouch L, Abriel H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42320755",
+          "doi": "10.1016/j.jmoldx.2026.06.001",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in Drug-Induced Cardiotoxicity: Roles, Mechanisms, and Therapeutic Potential.",
+          "authorString": "Leng K, Yang Z, Shi L, Sun Z, Gu M, Tang N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42900022",
+          "doi": "10.1002/jbt.71143",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Next-generation sequencing-based characterization of BRCA1/2 variants across multiple tumor types in Vietnamese patients.",
+          "authorString": "Nguyen HT, Vu MD, Nguyen DD, Dinh PN, Hoang VQ, Bui LN, Nguyen DT, Do PH, Tong TO, Nguyen VH, Han TT, Ha ST, Do HD, Ly TT, Nguyen VN.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42464142",
+          "doi": "10.1186/s12885-026-16085-0",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity.",
+          "authorString": "Dace P, Forrester NM, Zanti M, Cubitt L, Terwagne C, Buckley M, van Veen EM, Wilson TS, Scaffidi P, Michailidou K, Findlay GM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43015421",
+          "doi": "10.1038/s41588-026-02832-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reciprocal control of genome instability and RNA processing in cancer: Mechanisms and therapeutic opportunities.",
+          "authorString": "Grieco M, Giugliano F, Guccione E, Vitale I, Cereda M.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42993846",
+          "doi": "10.1126/sciadv.aei7541",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exome-based cancer driver gene comprehensive testing can provide a genetic diagnosis for individuals with triple-negative breast cancer.",
+          "authorString": "Alzate D, Sánchez AY, Pacheco Y, Isaza Ruget M, Sánchez R, Castillo C, Parra-López CA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42636242",
+          "doi": "10.1371/journal.pone.0356762",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Sequencing approaches in hereditary cancer testing: strengths, limitations and future directions.",
+          "authorString": "Belhadj S, Hatch CJ, LaDuca H, Horton C, Berger SI, Karam R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41851262",
+          "doi": "10.1038/s41431-026-02078-x",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Minigene-based characterization and classification of splice-associated variants in succinate dehydrogenase B.",
+          "authorString": "Köhler A, Baumann AA, Lewis N, Richter A, Richter S, William D, Cruz-García A, Glimm H, Fröhling S, Le Duc D, Schröck E, Jahn A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42711465",
+          "doi": "10.1038/s41698-026-01685-7",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Functional analysis of BRCA1 and BRCA2 splicing variants using a minigene assay.",
+          "authorString": "Yim H, Youn S, Chae SW, Kim Y, Jang J, Cho SI, Lee JS, Seong MW.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41318565",
+          "doi": "10.1186/s40246-025-00853-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "PrEditR: a protein-centric platform for CRISPR-mediated base editor sgRNA design.",
+          "authorString": "Vásquez-Castro F, Sanchez Solis LD, Myers SA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42999912",
+          "doi": "10.1093/bioadv/vbag323",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1/2&lt;/i&gt; variant landscape and clinical correlates in high-risk breast cancer patients from Eastern China.",
+          "authorString": "Gu W, Khan NU, Lei H, Fu J, Xu C, Chen X, Wang XJ, Chen T.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42444819",
+          "doi": "10.3389/fonc.2026.1792634",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Investigating the contribution of rare non-coding variants in BRCA1, BRCA2 and PALB2 to hereditary breast cancer.",
+          "authorString": "Zhao Q, Li N, Marinovic E, McInerny S, Zethoven M, Devereux L, Canson DM, Spurdle AB, Scott RJ, James PA, Campbell IG.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41935071",
+          "doi": "10.1038/s41523-026-00942-z",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Domain-specific Analysis of BRCA1 Variants Revealed Enrichment of G → T and C → A Transversions",
+          "authorString": "Beura PK, Singh J, Satapathy SS, Varma AK, Ray SK.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-8886029/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification of &lt;i&gt;Cis&lt;/i&gt;-Regulatory Elements Involved in Mutually Exclusive Alternative Splicing of Exon 3 in &lt;i&gt;SfGluCl&lt;/i&gt; from &lt;i&gt;Spodoptera frugiperda&lt;/i&gt;.",
+          "authorString": "Lin K, Song Z, Huang Q, Hasnain A, Tang T, Xu W, Amponsah P, Zhao C.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42650092",
+          "doi": "10.3390/genes17080899",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceSelectNet: a hierarchical Transformer-based deep learning model for splice site prediction.",
+          "authorString": "Miyachi Y, Nakai K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42328788",
+          "doi": "10.1093/nar/gkag625",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and functional characterization of the heterozygous LMNA c.1488 + 2T&gt;C splice variant in a Chinese patient with familial partial lipodystrophy type 2.",
+          "authorString": "Chai M, Zhang R, Guo L, Liu H, Yang M, Qu J, Liu F, Zhai Y, Wang W, Zheng H, Yan F, Liu F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43129794",
+          "doi": "10.3389/fgene.2026.1963869",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Nanoimaging, Spectroscopy, and Biosensor Assays for Alternatively Spliced RNA Isoforms in Disease Diagnostics.",
+          "authorString": "Kadam US, Zhou Z, Irudayaraj J, Cho IH, Hong JC.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42959665",
+          "doi": "10.1021/acsomega.6c07239",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Splicing of Homologous Recombination Genes Is Associated with Homologous Recombination Deficiency and Immunoregulatory Phenotypes in Breast Cancer.",
+          "authorString": "Basudan AM, Alshuweishi Y, AlSudais H, Alfhili MA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42940036",
+          "doi": "10.3390/biomedicines14102231",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The SeqSplice multiplexed minigene splicing assay for characterization and quantitation of variant-induced &lt;i&gt;BRCA1&lt;/i&gt; and &lt;i&gt;BRCA2&lt;/i&gt; splice isoforms.",
+          "authorString": "Canson DM, Parsons MT, Moir-Meyer G, Dumenil T, Montalban G, Lin E, McVeigh TP, Davidson AL, Bouckaert SM, Trau M, Korbie D, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40769711",
+          "doi": "10.1101/gr.279557.124",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exploring Genetic Contributions to Prostate Cancer Risk in an Asian Population-Based Study.",
+          "authorString": "Geng JH, Yu CC, Huang CY, Lin VC, Li CY, Wu MT, Chen SC, Bao BY, Huang SP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42415294",
+          "doi": "10.1002/cam4.71971",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.",
+          "authorString": "Schwartzman WE, Rao JS, Widdup L, Schnitzler GR, Jiang J, Gupta RM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43116729",
+          "doi": "10.1038/s41598-026-69604-1",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Decoding proteomic complexity of transcript variants and homologous isoforms for precision therapeutics.",
+          "authorString": "Kum SA, Ha HK, Bae SS.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42957433",
+          "doi": "10.4196/kjpp.26.299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Case Report: Functional validation of a rare variant &lt;i&gt;BRCA1 c.5193 + 2dupT&lt;/i&gt; in a family with cancer history.",
+          "authorString": "Dai G, Wang P, Wang D.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41098700",
+          "doi": "10.3389/fonc.2025.1623700",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants",
+          "authorString": "Zein M, Hassanien AE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.19.767866",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Synthetic ecteinascidins are transcription elongation inhibitors that combine BRCAness induction with DNA break formation to sensitize cancer cells to PARP inhibition",
+          "authorString": "Obid J, Cigrang M, Nogaret M, Capelli C, Hannus A, Ye T, Jung M, Davidson G, Guillén MJ, Avilés P, Ribeiro ML, Cuevas C, Coin F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.26.769447",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Isoforms as Molecular Modulators of Cellular Senescence in Cancer.",
+          "authorString": "García-Heredia JM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42938837",
+          "doi": "10.3390/cancers18203301",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Targeting &lt;i&gt;HORMAD1&lt;/i&gt; splicing enhances MEK inhibitor sensitivity in breast cancers.",
+          "authorString": "Sun C, Luo H, Zhang J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42309673",
+          "doi": "10.1261/rna.081080.126",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Genomic Profiling Reveals the Mutational Spectrum and Clinical Significance of BRCA1/2 and Other Cancer-Susceptibility Genes in Breast Cancer Patients from Southern Tunisia.",
+          "authorString": "Ammous-Boukhris N, Abdelmaksoud-Dammak R, Ben Kridis W, Ben-Ayed-Guerfali D, Guidara S, Feki A, Kamoun H, Khanfir A, Daoud J, Lizard GH, Gargouri A, Mokdad-Gargouri R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42738331",
+          "doi": "10.3390/cancers18172810",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A Landscape of Pathogenic Variants and Genetic Counseling in Hereditary Breast Cancer in Latin America and the Caribbean: A Scoping Review.",
+          "authorString": "Morales S, Palma-Ruiz D, Zúñiga-Venegas L, Romero S, Fernández-Ramires R, Alarcón P, Muñoz-Quezada MT, Celis P, Boidot R, Landeros N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43061322",
+          "doi": "10.1155/humu/2646966",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "CH Mutations in 16,812 Advanced Cancer Patients-Letter.",
+          "authorString": "Antonarakis ES, Nathanson KL, Reiss KA, Pritchard CC, Berchuck JE, Johnson K, Brown DW, Tukachinsky H.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40808404",
+          "doi": "10.1158/1078-0432.ccr-25-0945",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reversion mutations define minimal  <i>BRCA1/2</i>  requirements for therapy resistance",
+          "authorString": "Magraner-Pardo L, Kerrison W, Krastev DB, Alcraft R, Xiao H, Brough R, Song F, Choi S, Gulati A, Rodrigues M, Labidi-Galy I, Pujade-Lauraine E, Ray-Coquard I, Haider S, Pettitt SJ, Tutt ANJ, Lord CJ.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.05.22.727163",
+          "isOpenAccess": "Y",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Integrated RNA-based functional characterization facilitates reclassification of BRCA1/2 variants of uncertain significance in a clinical cancer cohort",
+          "authorString": "Jiang H, Tian J, Zhao Y, Wang B, Guo W, Su X, Zhang H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-10955700/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1&lt;/i&gt; Promoter Methylation Marks a Shared Blood Methylome State in Women with and Without Breast Cancer.",
+          "authorString": "Prajzendanc K, Sokołowska KE, Wojdacz TK, Lubiński J, Gronwald J, Jakubowska A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42942063",
+          "doi": "10.3390/ijms27209289",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Downregulation of GJA1-Derived circ_753 and circ_755 Differentially Modulates miR-182-5p Expression and Breast Cancer-Associated Phenotypes.",
+          "authorString": "Maatouk N, Briand J, Ismael J, Andraos S, Kurdi A, Lelièvre S, Nasr R, Talhouk R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42884092",
+          "doi": "10.3390/ijms27198849",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Generation of functional noncanonical donor splice sites by +2T variants in breast cancer susceptibility genes: impact on clinical interpretation.",
+          "authorString": "Llinares-Burguet I, Sanoguera-Miralles L, Bueno-Martínez E, García-Álvarez A, Valenzuela-Palomo A, Pérez-Segura P, de la Hoya M, Velasco-Sampedro EA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41230741",
+          "doi": "10.1002/path.6497",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Tfcp2l1 recruits Thrap3 to sustain ESC self-renewal via  <i>Jmjd1c</i>  exon-5 splicing and DNA repair choice",
+          "authorString": "Lu W, Wang X, Li Y, Chen P, Zhu Y, Ye S.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.05.764592",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Bridging the Diagnostic Gap in Hereditary Cancers with Simple, Cost-Effective, High-Throughput RNA Splicing Analysis.",
+          "authorString": "Amiot J, Levacher C, Thibaut LM, Lienard G, Vasseur S, Quenez O, Coutant S, Fourneaux S, Charbonnier F, Thorn H, Legros A, Aucouturier C, Castéra L, Leman R, Kasper E, Baert-Desurmont S, Krieger S, Ruminy P, Houdayer C.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40712994",
+          "doi": "10.1016/j.jmoldx.2025.06.003",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Clinical variant interpretation comparing two saturation genome editing-based functional studies for &lt;i&gt;BRCA2&lt;/i&gt;.",
+          "authorString": "Shin JH, Park KS, Kim YG, Jang MA, Jang JH, Kim JW.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42110911",
+          "doi": "10.3389/fgene.2026.1803717",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The HDAC8-U2AF1 Axis Dysregulates DNA Damage-Responsive RNA Splicing and Creates Targetable Vulnerabilities in Acute Myeloid Leukemia.",
+          "authorString": "Zhang L, Fu YH, Hua WK, Chen YC, Nguyen LXT, He X, Guo W, Zhu Y, Tseng CY, Chen Z, Dong H, Zhang L, Zhang B, Stark JM, Li L, Marcucci G, Kuo YH.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42847724",
+          "doi": "10.1158/0008-5472.can-25-5027",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs: from functional mechanisms to diagnostic and therapeutic targets.",
+          "authorString": "Tan L, Qiu R, Wijaya CS, Jin H, Zhu L, Luo J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43108067",
+          "doi": "10.1038/s41392-026-03105-5",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in tumor immunity and immunotherapy of breast cancer.",
+          "authorString": "Jiang Y, Wang YW, Zhang K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42812959",
+          "doi": "10.3389/fimmu.2026.1923329",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The Cholecystokinin-B Receptor as a Candidate Diagnostic Biomarker and Translational Target for Precision Oncology in Pancreatic Cancer.",
+          "authorString": "Smith JP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43026872",
+          "doi": "10.3390/cancers18213551",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A functional landscape for chromosome 17q in neuroblastoma: balancing replication stress and genomic stability.",
+          "authorString": "Hilgert E, Depestel L, Van Roy N, Roberts S, Durinck K, Speleman F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42567898",
+          "doi": "10.1038/s41416-026-03569-w",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        }
+      ]
+    }
+  },
+  "agents": {
+    "clinical": {
+      "agent": "Clinical Evidence Agent",
+      "status": "records_found",
+      "records": [
+        {
+          "uid": "868143",
+          "accession": "VCV000868143.22",
+          "title": "NM_007294.4(BRCA1):c.5193+15T>A",
+          "clinical_assertions": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000017.11:43063317:A:T",
+          "molecular_consequence": [
+            "intron variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Likely benign",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "last_evaluated": "2024/12/17 00:00",
+          "uid": "868143",
+          "accession": "VCV000868143.22"
+        }
+      ],
+      "findings": [
+        "ClinVar returned classification assertions; review status is retained per assertion."
+      ],
+      "evidence_gaps": [],
+      "human_review_required": true,
+      "pathogenicity_assigned": false
+    },
+    "population": {
+      "agent": "Population Evidence Agent",
+      "status": "retrieval_error",
+      "gnomad": {
+        "status": "retrieval_error",
+        "dataset": "gnomad_r4",
+        "variant_id": null,
+        "exomes": null,
+        "genomes": null,
+        "error": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+      },
+      "genomeindia": {
+        "status": "not_configured",
+        "allele_frequency": null
+      },
+      "findings": [
+        "gnomAD frequencies are population observations, not pathogenicity classifications."
+      ],
+      "evidence_gaps": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "human_review_required": true
+    },
+    "functional": {
+      "agent": "Functional Evidence Agent",
+      "status": "retrieved",
+      "consequence_terms": [
+        "intron_variant"
+      ],
+      "impact": "MODIFIER",
+      "transcript_id": "ENST00000357654",
+      "hgvsc": null,
+      "hgvsp": null,
+      "protein_start": null,
+      "amino_acids": null,
+      "sift_prediction": null,
+      "sift_score": null,
+      "polyphen_prediction": null,
+      "polyphen_score": null,
+      "spliceai": null,
+      "experimental_functional_evidence": "not retrieved",
+      "findings": [
+        "Ensembl VEP annotation is computational annotation, not an experimental functional assay."
+      ],
+      "evidence_gaps": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "human_review_required": true
+    },
+    "literature": {
+      "agent": "Literature Evidence Agent",
+      "status": "retrieved",
+      "retrieval_performed": null,
+      "variant_specific_records": [],
+      "gene_context_records": [
+        {
+          "search_kind": "gene_context",
+          "title": "Disrupting the Transcriptome: How Dysregulated Alternative Splicing of Canonical Tumor Suppressor Genes Enhances Tumorigenesis.",
+          "authorString": "Joniec EA, Fisher ME, Shoemaker R, Lee DF.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43173964",
+          "doi": "10.3390/cancers18233915",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Evidence-based recommendations for application of construct-based splicing data in clinical variant classification.",
+          "authorString": "Canson DM, Wiggins GAR, Velasco-Sampedro EA, Pearson JF, Walker LC, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43010041",
+          "doi": "10.1186/s13073-026-01746-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The role of non-coding variants in hereditary cancer syndromes: mechanistic insights and clinical implications.",
+          "authorString": "Bosco S, Beniwal SS, Gurram YS, Shaikh MA, Ribeiro da Costa REA, Rawat A, Jeong Y, Çelik EÖ, Mwaanga C, Mishra A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42433780",
+          "doi": "10.1097/ms9.0000000000005190",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Study of P53 in Multiple Myeloma Patients by the Combination of Target Multilayer Analysis.",
+          "authorString": "De Ramón C, Rojas EA, Misiewicz-Krzeminska I, García-Álvarez M, Cuadrado M, Cristobal-Vargas S, Cardona-Benavides IJ, Isidro I, Calasanz MJ, Alcoceba M, García-Sanz R, Rosiñol L, Martínez-López J, Bladé J, Lahuerta Juan J, San Miguel JF, Mateos MV, Gutiérrez NC, Corchete LA.",
+          "journalTitle": null,
+          "pubYear": "2027",
+          "pmid": "43165284",
+          "doi": "10.1002/hon.70299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and Computational Analysis of &lt;i&gt;BRCA1&lt;/i&gt; Variants in Mexican Women from Jalisco, Mexico, with Breast and Ovarian Cancer.",
+          "authorString": "Gallegos-Arreola MP, Garibaldi-Ríos AF, Dávalos-Rodríguez IP, Magaña-Torres MT, Figuera LE, Zúñiga-González GM, Gómez-Meda BC, Torres-Mendoza BM, Villegas-Pacheco R, Gómez-Cerda R, Cárdenas-Valdez JC, Meza-Chavolla SO, Rosales-Reynoso MA, Ángeles-Bueno WG, Gómez-Villegas MJ, Espinoza DDRP, García-Ortiz JE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42646584",
+          "doi": "10.3390/medsci14040450",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics.",
+          "authorString": "Calandra N, Mereu E, Ogliara P, Casalis Cavalchini G, Giachino DF, Parasiliti Caprino M, Gai G, Mussa A, Vallero S, Grosso E, Zonta A, Fagioli F, Ruggiu M, Pasini B, Piva R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42642213",
+          "doi": "10.1136/jmg-2026-111675",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;paRDal&lt;/i&gt;: bioinformatics framework for a parallel RNA and DNA NGS analysis in hereditary cancer diagnostics.",
+          "authorString": "Matejkova K, Nehasil P, Kleiblova P, Ptackova T, Cerna M, Just P, Vit O, Zemankova P, Giertlova M, Janatova M, Soukupova J, Brorson IS, Kleibl Z.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42979107",
+          "doi": "10.3389/fbinf.2026.1944540",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Long-Read Nanopore Sequencing Enhances BRCA1/2 Variant Detection Compared with Ion Torrent Analysis.",
+          "authorString": "El Makhzen N, El Hejjioui B, ElMakhzen B, Bouramtane A, Bennis S, Bouguenouch L, Abriel H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42320755",
+          "doi": "10.1016/j.jmoldx.2026.06.001",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in Drug-Induced Cardiotoxicity: Roles, Mechanisms, and Therapeutic Potential.",
+          "authorString": "Leng K, Yang Z, Shi L, Sun Z, Gu M, Tang N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42900022",
+          "doi": "10.1002/jbt.71143",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Next-generation sequencing-based characterization of BRCA1/2 variants across multiple tumor types in Vietnamese patients.",
+          "authorString": "Nguyen HT, Vu MD, Nguyen DD, Dinh PN, Hoang VQ, Bui LN, Nguyen DT, Do PH, Tong TO, Nguyen VH, Han TT, Ha ST, Do HD, Ly TT, Nguyen VN.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42464142",
+          "doi": "10.1186/s12885-026-16085-0",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity.",
+          "authorString": "Dace P, Forrester NM, Zanti M, Cubitt L, Terwagne C, Buckley M, van Veen EM, Wilson TS, Scaffidi P, Michailidou K, Findlay GM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43015421",
+          "doi": "10.1038/s41588-026-02832-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reciprocal control of genome instability and RNA processing in cancer: Mechanisms and therapeutic opportunities.",
+          "authorString": "Grieco M, Giugliano F, Guccione E, Vitale I, Cereda M.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42993846",
+          "doi": "10.1126/sciadv.aei7541",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exome-based cancer driver gene comprehensive testing can provide a genetic diagnosis for individuals with triple-negative breast cancer.",
+          "authorString": "Alzate D, Sánchez AY, Pacheco Y, Isaza Ruget M, Sánchez R, Castillo C, Parra-López CA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42636242",
+          "doi": "10.1371/journal.pone.0356762",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Sequencing approaches in hereditary cancer testing: strengths, limitations and future directions.",
+          "authorString": "Belhadj S, Hatch CJ, LaDuca H, Horton C, Berger SI, Karam R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41851262",
+          "doi": "10.1038/s41431-026-02078-x",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Minigene-based characterization and classification of splice-associated variants in succinate dehydrogenase B.",
+          "authorString": "Köhler A, Baumann AA, Lewis N, Richter A, Richter S, William D, Cruz-García A, Glimm H, Fröhling S, Le Duc D, Schröck E, Jahn A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42711465",
+          "doi": "10.1038/s41698-026-01685-7",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Functional analysis of BRCA1 and BRCA2 splicing variants using a minigene assay.",
+          "authorString": "Yim H, Youn S, Chae SW, Kim Y, Jang J, Cho SI, Lee JS, Seong MW.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41318565",
+          "doi": "10.1186/s40246-025-00853-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "PrEditR: a protein-centric platform for CRISPR-mediated base editor sgRNA design.",
+          "authorString": "Vásquez-Castro F, Sanchez Solis LD, Myers SA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42999912",
+          "doi": "10.1093/bioadv/vbag323",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1/2&lt;/i&gt; variant landscape and clinical correlates in high-risk breast cancer patients from Eastern China.",
+          "authorString": "Gu W, Khan NU, Lei H, Fu J, Xu C, Chen X, Wang XJ, Chen T.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42444819",
+          "doi": "10.3389/fonc.2026.1792634",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Investigating the contribution of rare non-coding variants in BRCA1, BRCA2 and PALB2 to hereditary breast cancer.",
+          "authorString": "Zhao Q, Li N, Marinovic E, McInerny S, Zethoven M, Devereux L, Canson DM, Spurdle AB, Scott RJ, James PA, Campbell IG.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41935071",
+          "doi": "10.1038/s41523-026-00942-z",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Domain-specific Analysis of BRCA1 Variants Revealed Enrichment of G → T and C → A Transversions",
+          "authorString": "Beura PK, Singh J, Satapathy SS, Varma AK, Ray SK.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-8886029/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification of &lt;i&gt;Cis&lt;/i&gt;-Regulatory Elements Involved in Mutually Exclusive Alternative Splicing of Exon 3 in &lt;i&gt;SfGluCl&lt;/i&gt; from &lt;i&gt;Spodoptera frugiperda&lt;/i&gt;.",
+          "authorString": "Lin K, Song Z, Huang Q, Hasnain A, Tang T, Xu W, Amponsah P, Zhao C.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42650092",
+          "doi": "10.3390/genes17080899",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceSelectNet: a hierarchical Transformer-based deep learning model for splice site prediction.",
+          "authorString": "Miyachi Y, Nakai K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42328788",
+          "doi": "10.1093/nar/gkag625",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and functional characterization of the heterozygous LMNA c.1488 + 2T&gt;C splice variant in a Chinese patient with familial partial lipodystrophy type 2.",
+          "authorString": "Chai M, Zhang R, Guo L, Liu H, Yang M, Qu J, Liu F, Zhai Y, Wang W, Zheng H, Yan F, Liu F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43129794",
+          "doi": "10.3389/fgene.2026.1963869",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Nanoimaging, Spectroscopy, and Biosensor Assays for Alternatively Spliced RNA Isoforms in Disease Diagnostics.",
+          "authorString": "Kadam US, Zhou Z, Irudayaraj J, Cho IH, Hong JC.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42959665",
+          "doi": "10.1021/acsomega.6c07239",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Splicing of Homologous Recombination Genes Is Associated with Homologous Recombination Deficiency and Immunoregulatory Phenotypes in Breast Cancer.",
+          "authorString": "Basudan AM, Alshuweishi Y, AlSudais H, Alfhili MA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42940036",
+          "doi": "10.3390/biomedicines14102231",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The SeqSplice multiplexed minigene splicing assay for characterization and quantitation of variant-induced &lt;i&gt;BRCA1&lt;/i&gt; and &lt;i&gt;BRCA2&lt;/i&gt; splice isoforms.",
+          "authorString": "Canson DM, Parsons MT, Moir-Meyer G, Dumenil T, Montalban G, Lin E, McVeigh TP, Davidson AL, Bouckaert SM, Trau M, Korbie D, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40769711",
+          "doi": "10.1101/gr.279557.124",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exploring Genetic Contributions to Prostate Cancer Risk in an Asian Population-Based Study.",
+          "authorString": "Geng JH, Yu CC, Huang CY, Lin VC, Li CY, Wu MT, Chen SC, Bao BY, Huang SP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42415294",
+          "doi": "10.1002/cam4.71971",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.",
+          "authorString": "Schwartzman WE, Rao JS, Widdup L, Schnitzler GR, Jiang J, Gupta RM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43116729",
+          "doi": "10.1038/s41598-026-69604-1",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Decoding proteomic complexity of transcript variants and homologous isoforms for precision therapeutics.",
+          "authorString": "Kum SA, Ha HK, Bae SS.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42957433",
+          "doi": "10.4196/kjpp.26.299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Case Report: Functional validation of a rare variant &lt;i&gt;BRCA1 c.5193 + 2dupT&lt;/i&gt; in a family with cancer history.",
+          "authorString": "Dai G, Wang P, Wang D.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41098700",
+          "doi": "10.3389/fonc.2025.1623700",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants",
+          "authorString": "Zein M, Hassanien AE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.19.767866",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Synthetic ecteinascidins are transcription elongation inhibitors that combine BRCAness induction with DNA break formation to sensitize cancer cells to PARP inhibition",
+          "authorString": "Obid J, Cigrang M, Nogaret M, Capelli C, Hannus A, Ye T, Jung M, Davidson G, Guillén MJ, Avilés P, Ribeiro ML, Cuevas C, Coin F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.26.769447",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Isoforms as Molecular Modulators of Cellular Senescence in Cancer.",
+          "authorString": "García-Heredia JM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42938837",
+          "doi": "10.3390/cancers18203301",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Targeting &lt;i&gt;HORMAD1&lt;/i&gt; splicing enhances MEK inhibitor sensitivity in breast cancers.",
+          "authorString": "Sun C, Luo H, Zhang J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42309673",
+          "doi": "10.1261/rna.081080.126",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Genomic Profiling Reveals the Mutational Spectrum and Clinical Significance of BRCA1/2 and Other Cancer-Susceptibility Genes in Breast Cancer Patients from Southern Tunisia.",
+          "authorString": "Ammous-Boukhris N, Abdelmaksoud-Dammak R, Ben Kridis W, Ben-Ayed-Guerfali D, Guidara S, Feki A, Kamoun H, Khanfir A, Daoud J, Lizard GH, Gargouri A, Mokdad-Gargouri R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42738331",
+          "doi": "10.3390/cancers18172810",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A Landscape of Pathogenic Variants and Genetic Counseling in Hereditary Breast Cancer in Latin America and the Caribbean: A Scoping Review.",
+          "authorString": "Morales S, Palma-Ruiz D, Zúñiga-Venegas L, Romero S, Fernández-Ramires R, Alarcón P, Muñoz-Quezada MT, Celis P, Boidot R, Landeros N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43061322",
+          "doi": "10.1155/humu/2646966",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "CH Mutations in 16,812 Advanced Cancer Patients-Letter.",
+          "authorString": "Antonarakis ES, Nathanson KL, Reiss KA, Pritchard CC, Berchuck JE, Johnson K, Brown DW, Tukachinsky H.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40808404",
+          "doi": "10.1158/1078-0432.ccr-25-0945",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reversion mutations define minimal  <i>BRCA1/2</i>  requirements for therapy resistance",
+          "authorString": "Magraner-Pardo L, Kerrison W, Krastev DB, Alcraft R, Xiao H, Brough R, Song F, Choi S, Gulati A, Rodrigues M, Labidi-Galy I, Pujade-Lauraine E, Ray-Coquard I, Haider S, Pettitt SJ, Tutt ANJ, Lord CJ.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.05.22.727163",
+          "isOpenAccess": "Y",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Integrated RNA-based functional characterization facilitates reclassification of BRCA1/2 variants of uncertain significance in a clinical cancer cohort",
+          "authorString": "Jiang H, Tian J, Zhao Y, Wang B, Guo W, Su X, Zhang H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-10955700/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1&lt;/i&gt; Promoter Methylation Marks a Shared Blood Methylome State in Women with and Without Breast Cancer.",
+          "authorString": "Prajzendanc K, Sokołowska KE, Wojdacz TK, Lubiński J, Gronwald J, Jakubowska A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42942063",
+          "doi": "10.3390/ijms27209289",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Downregulation of GJA1-Derived circ_753 and circ_755 Differentially Modulates miR-182-5p Expression and Breast Cancer-Associated Phenotypes.",
+          "authorString": "Maatouk N, Briand J, Ismael J, Andraos S, Kurdi A, Lelièvre S, Nasr R, Talhouk R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42884092",
+          "doi": "10.3390/ijms27198849",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Generation of functional noncanonical donor splice sites by +2T variants in breast cancer susceptibility genes: impact on clinical interpretation.",
+          "authorString": "Llinares-Burguet I, Sanoguera-Miralles L, Bueno-Martínez E, García-Álvarez A, Valenzuela-Palomo A, Pérez-Segura P, de la Hoya M, Velasco-Sampedro EA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41230741",
+          "doi": "10.1002/path.6497",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Tfcp2l1 recruits Thrap3 to sustain ESC self-renewal via  <i>Jmjd1c</i>  exon-5 splicing and DNA repair choice",
+          "authorString": "Lu W, Wang X, Li Y, Chen P, Zhu Y, Ye S.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.05.764592",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Bridging the Diagnostic Gap in Hereditary Cancers with Simple, Cost-Effective, High-Throughput RNA Splicing Analysis.",
+          "authorString": "Amiot J, Levacher C, Thibaut LM, Lienard G, Vasseur S, Quenez O, Coutant S, Fourneaux S, Charbonnier F, Thorn H, Legros A, Aucouturier C, Castéra L, Leman R, Kasper E, Baert-Desurmont S, Krieger S, Ruminy P, Houdayer C.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40712994",
+          "doi": "10.1016/j.jmoldx.2025.06.003",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Clinical variant interpretation comparing two saturation genome editing-based functional studies for &lt;i&gt;BRCA2&lt;/i&gt;.",
+          "authorString": "Shin JH, Park KS, Kim YG, Jang MA, Jang JH, Kim JW.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42110911",
+          "doi": "10.3389/fgene.2026.1803717",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The HDAC8-U2AF1 Axis Dysregulates DNA Damage-Responsive RNA Splicing and Creates Targetable Vulnerabilities in Acute Myeloid Leukemia.",
+          "authorString": "Zhang L, Fu YH, Hua WK, Chen YC, Nguyen LXT, He X, Guo W, Zhu Y, Tseng CY, Chen Z, Dong H, Zhang L, Zhang B, Stark JM, Li L, Marcucci G, Kuo YH.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42847724",
+          "doi": "10.1158/0008-5472.can-25-5027",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs: from functional mechanisms to diagnostic and therapeutic targets.",
+          "authorString": "Tan L, Qiu R, Wijaya CS, Jin H, Zhu L, Luo J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43108067",
+          "doi": "10.1038/s41392-026-03105-5",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in tumor immunity and immunotherapy of breast cancer.",
+          "authorString": "Jiang Y, Wang YW, Zhang K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42812959",
+          "doi": "10.3389/fimmu.2026.1923329",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The Cholecystokinin-B Receptor as a Candidate Diagnostic Biomarker and Translational Target for Precision Oncology in Pancreatic Cancer.",
+          "authorString": "Smith JP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43026872",
+          "doi": "10.3390/cancers18213551",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A functional landscape for chromosome 17q in neuroblastoma: balancing replication stress and genomic stability.",
+          "authorString": "Hilgert E, Depestel L, Van Roy N, Roberts S, Durinck K, Speleman F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42567898",
+          "doi": "10.1038/s41416-026-03569-w",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        }
+      ],
+      "citation_verification_performed": false,
+      "evidence_gaps": [
+        "No exact-variant literature record found by the configured searches."
+      ],
+      "human_review_required": true
+    }
+  },
+  "synthesis": {
+    "agent": "Evidence Synthesis Agent",
+    "status": "synthesis_completed",
+    "variant": {
+      "gene": "BRCA1",
+      "hgvs": "c.5193+15T>A",
+      "transcript": "ENST00000357654",
+      "case_id": "BRCA1_c.5193_plus_15T_A"
+    },
+    "module_status": {
+      "clinical": "records_found",
+      "population": "retrieval_error",
+      "functional": "retrieved",
+      "literature": "retrieved"
+    },
+    "clinical_evidence": {
+      "agent": "Clinical Evidence Agent",
+      "status": "records_found",
+      "records": [
+        {
+          "uid": "868143",
+          "accession": "VCV000868143.22",
+          "title": "NM_007294.4(BRCA1):c.5193+15T>A",
+          "clinical_assertions": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000017.11:43063317:A:T",
+          "molecular_consequence": [
+            "intron variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Likely benign",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "last_evaluated": "2024/12/17 00:00",
+          "uid": "868143",
+          "accession": "VCV000868143.22"
+        }
+      ],
+      "findings": [
+        "ClinVar returned classification assertions; review status is retained per assertion."
+      ],
+      "evidence_gaps": [],
+      "human_review_required": true,
+      "pathogenicity_assigned": false
+    },
+    "population_evidence": {
+      "agent": "Population Evidence Agent",
+      "status": "retrieval_error",
+      "gnomad": {
+        "status": "retrieval_error",
+        "dataset": "gnomad_r4",
+        "variant_id": null,
+        "exomes": null,
+        "genomes": null,
+        "error": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+      },
+      "genomeindia": {
+        "status": "not_configured",
+        "allele_frequency": null
+      },
+      "findings": [
+        "gnomAD frequencies are population observations, not pathogenicity classifications."
+      ],
+      "evidence_gaps": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "human_review_required": true
+    },
+    "functional_evidence": {
+      "agent": "Functional Evidence Agent",
+      "status": "retrieved",
+      "consequence_terms": [
+        "intron_variant"
+      ],
+      "impact": "MODIFIER",
+      "transcript_id": "ENST00000357654",
+      "hgvsc": null,
+      "hgvsp": null,
+      "protein_start": null,
+      "amino_acids": null,
+      "sift_prediction": null,
+      "sift_score": null,
+      "polyphen_prediction": null,
+      "polyphen_score": null,
+      "spliceai": null,
+      "experimental_functional_evidence": "not retrieved",
+      "findings": [
+        "Ensembl VEP annotation is computational annotation, not an experimental functional assay."
+      ],
+      "evidence_gaps": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "human_review_required": true
+    },
+    "literature_evidence": {
+      "agent": "Literature Evidence Agent",
+      "status": "retrieved",
+      "retrieval_performed": null,
+      "variant_specific_records": [],
+      "gene_context_records": [
+        {
+          "search_kind": "gene_context",
+          "title": "Disrupting the Transcriptome: How Dysregulated Alternative Splicing of Canonical Tumor Suppressor Genes Enhances Tumorigenesis.",
+          "authorString": "Joniec EA, Fisher ME, Shoemaker R, Lee DF.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43173964",
+          "doi": "10.3390/cancers18233915",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Evidence-based recommendations for application of construct-based splicing data in clinical variant classification.",
+          "authorString": "Canson DM, Wiggins GAR, Velasco-Sampedro EA, Pearson JF, Walker LC, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43010041",
+          "doi": "10.1186/s13073-026-01746-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The role of non-coding variants in hereditary cancer syndromes: mechanistic insights and clinical implications.",
+          "authorString": "Bosco S, Beniwal SS, Gurram YS, Shaikh MA, Ribeiro da Costa REA, Rawat A, Jeong Y, Çelik EÖ, Mwaanga C, Mishra A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42433780",
+          "doi": "10.1097/ms9.0000000000005190",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Study of P53 in Multiple Myeloma Patients by the Combination of Target Multilayer Analysis.",
+          "authorString": "De Ramón C, Rojas EA, Misiewicz-Krzeminska I, García-Álvarez M, Cuadrado M, Cristobal-Vargas S, Cardona-Benavides IJ, Isidro I, Calasanz MJ, Alcoceba M, García-Sanz R, Rosiñol L, Martínez-López J, Bladé J, Lahuerta Juan J, San Miguel JF, Mateos MV, Gutiérrez NC, Corchete LA.",
+          "journalTitle": null,
+          "pubYear": "2027",
+          "pmid": "43165284",
+          "doi": "10.1002/hon.70299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and Computational Analysis of &lt;i&gt;BRCA1&lt;/i&gt; Variants in Mexican Women from Jalisco, Mexico, with Breast and Ovarian Cancer.",
+          "authorString": "Gallegos-Arreola MP, Garibaldi-Ríos AF, Dávalos-Rodríguez IP, Magaña-Torres MT, Figuera LE, Zúñiga-González GM, Gómez-Meda BC, Torres-Mendoza BM, Villegas-Pacheco R, Gómez-Cerda R, Cárdenas-Valdez JC, Meza-Chavolla SO, Rosales-Reynoso MA, Ángeles-Bueno WG, Gómez-Villegas MJ, Espinoza DDRP, García-Ortiz JE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42646584",
+          "doi": "10.3390/medsci14040450",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics.",
+          "authorString": "Calandra N, Mereu E, Ogliara P, Casalis Cavalchini G, Giachino DF, Parasiliti Caprino M, Gai G, Mussa A, Vallero S, Grosso E, Zonta A, Fagioli F, Ruggiu M, Pasini B, Piva R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42642213",
+          "doi": "10.1136/jmg-2026-111675",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;paRDal&lt;/i&gt;: bioinformatics framework for a parallel RNA and DNA NGS analysis in hereditary cancer diagnostics.",
+          "authorString": "Matejkova K, Nehasil P, Kleiblova P, Ptackova T, Cerna M, Just P, Vit O, Zemankova P, Giertlova M, Janatova M, Soukupova J, Brorson IS, Kleibl Z.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42979107",
+          "doi": "10.3389/fbinf.2026.1944540",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Long-Read Nanopore Sequencing Enhances BRCA1/2 Variant Detection Compared with Ion Torrent Analysis.",
+          "authorString": "El Makhzen N, El Hejjioui B, ElMakhzen B, Bouramtane A, Bennis S, Bouguenouch L, Abriel H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42320755",
+          "doi": "10.1016/j.jmoldx.2026.06.001",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in Drug-Induced Cardiotoxicity: Roles, Mechanisms, and Therapeutic Potential.",
+          "authorString": "Leng K, Yang Z, Shi L, Sun Z, Gu M, Tang N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42900022",
+          "doi": "10.1002/jbt.71143",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Next-generation sequencing-based characterization of BRCA1/2 variants across multiple tumor types in Vietnamese patients.",
+          "authorString": "Nguyen HT, Vu MD, Nguyen DD, Dinh PN, Hoang VQ, Bui LN, Nguyen DT, Do PH, Tong TO, Nguyen VH, Han TT, Ha ST, Do HD, Ly TT, Nguyen VN.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42464142",
+          "doi": "10.1186/s12885-026-16085-0",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity.",
+          "authorString": "Dace P, Forrester NM, Zanti M, Cubitt L, Terwagne C, Buckley M, van Veen EM, Wilson TS, Scaffidi P, Michailidou K, Findlay GM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43015421",
+          "doi": "10.1038/s41588-026-02832-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reciprocal control of genome instability and RNA processing in cancer: Mechanisms and therapeutic opportunities.",
+          "authorString": "Grieco M, Giugliano F, Guccione E, Vitale I, Cereda M.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42993846",
+          "doi": "10.1126/sciadv.aei7541",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exome-based cancer driver gene comprehensive testing can provide a genetic diagnosis for individuals with triple-negative breast cancer.",
+          "authorString": "Alzate D, Sánchez AY, Pacheco Y, Isaza Ruget M, Sánchez R, Castillo C, Parra-López CA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42636242",
+          "doi": "10.1371/journal.pone.0356762",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Sequencing approaches in hereditary cancer testing: strengths, limitations and future directions.",
+          "authorString": "Belhadj S, Hatch CJ, LaDuca H, Horton C, Berger SI, Karam R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41851262",
+          "doi": "10.1038/s41431-026-02078-x",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Minigene-based characterization and classification of splice-associated variants in succinate dehydrogenase B.",
+          "authorString": "Köhler A, Baumann AA, Lewis N, Richter A, Richter S, William D, Cruz-García A, Glimm H, Fröhling S, Le Duc D, Schröck E, Jahn A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42711465",
+          "doi": "10.1038/s41698-026-01685-7",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Functional analysis of BRCA1 and BRCA2 splicing variants using a minigene assay.",
+          "authorString": "Yim H, Youn S, Chae SW, Kim Y, Jang J, Cho SI, Lee JS, Seong MW.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41318565",
+          "doi": "10.1186/s40246-025-00853-3",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "PrEditR: a protein-centric platform for CRISPR-mediated base editor sgRNA design.",
+          "authorString": "Vásquez-Castro F, Sanchez Solis LD, Myers SA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42999912",
+          "doi": "10.1093/bioadv/vbag323",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1/2&lt;/i&gt; variant landscape and clinical correlates in high-risk breast cancer patients from Eastern China.",
+          "authorString": "Gu W, Khan NU, Lei H, Fu J, Xu C, Chen X, Wang XJ, Chen T.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42444819",
+          "doi": "10.3389/fonc.2026.1792634",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Investigating the contribution of rare non-coding variants in BRCA1, BRCA2 and PALB2 to hereditary breast cancer.",
+          "authorString": "Zhao Q, Li N, Marinovic E, McInerny S, Zethoven M, Devereux L, Canson DM, Spurdle AB, Scott RJ, James PA, Campbell IG.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41935071",
+          "doi": "10.1038/s41523-026-00942-z",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Domain-specific Analysis of BRCA1 Variants Revealed Enrichment of G → T and C → A Transversions",
+          "authorString": "Beura PK, Singh J, Satapathy SS, Varma AK, Ray SK.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-8886029/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification of &lt;i&gt;Cis&lt;/i&gt;-Regulatory Elements Involved in Mutually Exclusive Alternative Splicing of Exon 3 in &lt;i&gt;SfGluCl&lt;/i&gt; from &lt;i&gt;Spodoptera frugiperda&lt;/i&gt;.",
+          "authorString": "Lin K, Song Z, Huang Q, Hasnain A, Tang T, Xu W, Amponsah P, Zhao C.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42650092",
+          "doi": "10.3390/genes17080899",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceSelectNet: a hierarchical Transformer-based deep learning model for splice site prediction.",
+          "authorString": "Miyachi Y, Nakai K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42328788",
+          "doi": "10.1093/nar/gkag625",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Identification and functional characterization of the heterozygous LMNA c.1488 + 2T&gt;C splice variant in a Chinese patient with familial partial lipodystrophy type 2.",
+          "authorString": "Chai M, Zhang R, Guo L, Liu H, Yang M, Qu J, Liu F, Zhai Y, Wang W, Zheng H, Yan F, Liu F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43129794",
+          "doi": "10.3389/fgene.2026.1963869",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Nanoimaging, Spectroscopy, and Biosensor Assays for Alternatively Spliced RNA Isoforms in Disease Diagnostics.",
+          "authorString": "Kadam US, Zhou Z, Irudayaraj J, Cho IH, Hong JC.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42959665",
+          "doi": "10.1021/acsomega.6c07239",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Splicing of Homologous Recombination Genes Is Associated with Homologous Recombination Deficiency and Immunoregulatory Phenotypes in Breast Cancer.",
+          "authorString": "Basudan AM, Alshuweishi Y, AlSudais H, Alfhili MA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42940036",
+          "doi": "10.3390/biomedicines14102231",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The SeqSplice multiplexed minigene splicing assay for characterization and quantitation of variant-induced &lt;i&gt;BRCA1&lt;/i&gt; and &lt;i&gt;BRCA2&lt;/i&gt; splice isoforms.",
+          "authorString": "Canson DM, Parsons MT, Moir-Meyer G, Dumenil T, Montalban G, Lin E, McVeigh TP, Davidson AL, Bouckaert SM, Trau M, Korbie D, Spurdle AB.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40769711",
+          "doi": "10.1101/gr.279557.124",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Exploring Genetic Contributions to Prostate Cancer Risk in an Asian Population-Based Study.",
+          "authorString": "Geng JH, Yu CC, Huang CY, Lin VC, Li CY, Wu MT, Chen SC, Bao BY, Huang SP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42415294",
+          "doi": "10.1002/cam4.71971",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Discovery and functional characterization of novel non-coding variants in a case of late-onset familial cerebral cavernous malformation.",
+          "authorString": "Schwartzman WE, Rao JS, Widdup L, Schnitzler GR, Jiang J, Gupta RM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43116729",
+          "doi": "10.1038/s41598-026-69604-1",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Decoding proteomic complexity of transcript variants and homologous isoforms for precision therapeutics.",
+          "authorString": "Kum SA, Ha HK, Bae SS.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42957433",
+          "doi": "10.4196/kjpp.26.299",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Case Report: Functional validation of a rare variant &lt;i&gt;BRCA1 c.5193 + 2dupT&lt;/i&gt; in a family with cancer history.",
+          "authorString": "Dai G, Wang P, Wang D.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "41098700",
+          "doi": "10.3389/fonc.2025.1623700",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants",
+          "authorString": "Zein M, Hassanien AE.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.19.767866",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Synthetic ecteinascidins are transcription elongation inhibitors that combine BRCAness induction with DNA break formation to sensitize cancer cells to PARP inhibition",
+          "authorString": "Obid J, Cigrang M, Nogaret M, Capelli C, Hannus A, Ye T, Jung M, Davidson G, Guillén MJ, Avilés P, Ribeiro ML, Cuevas C, Coin F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.26.769447",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Alternative Isoforms as Molecular Modulators of Cellular Senescence in Cancer.",
+          "authorString": "García-Heredia JM.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42938837",
+          "doi": "10.3390/cancers18203301",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Targeting &lt;i&gt;HORMAD1&lt;/i&gt; splicing enhances MEK inhibitor sensitivity in breast cancers.",
+          "authorString": "Sun C, Luo H, Zhang J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42309673",
+          "doi": "10.1261/rna.081080.126",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Comprehensive Genomic Profiling Reveals the Mutational Spectrum and Clinical Significance of BRCA1/2 and Other Cancer-Susceptibility Genes in Breast Cancer Patients from Southern Tunisia.",
+          "authorString": "Ammous-Boukhris N, Abdelmaksoud-Dammak R, Ben Kridis W, Ben-Ayed-Guerfali D, Guidara S, Feki A, Kamoun H, Khanfir A, Daoud J, Lizard GH, Gargouri A, Mokdad-Gargouri R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42738331",
+          "doi": "10.3390/cancers18172810",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A Landscape of Pathogenic Variants and Genetic Counseling in Hereditary Breast Cancer in Latin America and the Caribbean: A Scoping Review.",
+          "authorString": "Morales S, Palma-Ruiz D, Zúñiga-Venegas L, Romero S, Fernández-Ramires R, Alarcón P, Muñoz-Quezada MT, Celis P, Boidot R, Landeros N.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43061322",
+          "doi": "10.1155/humu/2646966",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "CH Mutations in 16,812 Advanced Cancer Patients-Letter.",
+          "authorString": "Antonarakis ES, Nathanson KL, Reiss KA, Pritchard CC, Berchuck JE, Johnson K, Brown DW, Tukachinsky H.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40808404",
+          "doi": "10.1158/1078-0432.ccr-25-0945",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Reversion mutations define minimal  <i>BRCA1/2</i>  requirements for therapy resistance",
+          "authorString": "Magraner-Pardo L, Kerrison W, Krastev DB, Alcraft R, Xiao H, Brough R, Song F, Choi S, Gulati A, Rodrigues M, Labidi-Galy I, Pujade-Lauraine E, Ray-Coquard I, Haider S, Pettitt SJ, Tutt ANJ, Lord CJ.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.05.22.727163",
+          "isOpenAccess": "Y",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Integrated RNA-based functional characterization facilitates reclassification of BRCA1/2 variants of uncertain significance in a clinical cancer cohort",
+          "authorString": "Jiang H, Tian J, Zhao Y, Wang B, Guo W, Su X, Zhang H.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.21203/rs.3.rs-10955700/v1",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "&lt;i&gt;BRCA1&lt;/i&gt; Promoter Methylation Marks a Shared Blood Methylome State in Women with and Without Breast Cancer.",
+          "authorString": "Prajzendanc K, Sokołowska KE, Wojdacz TK, Lubiński J, Gronwald J, Jakubowska A.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42942063",
+          "doi": "10.3390/ijms27209289",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Downregulation of GJA1-Derived circ_753 and circ_755 Differentially Modulates miR-182-5p Expression and Breast Cancer-Associated Phenotypes.",
+          "authorString": "Maatouk N, Briand J, Ismael J, Andraos S, Kurdi A, Lelièvre S, Nasr R, Talhouk R.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42884092",
+          "doi": "10.3390/ijms27198849",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Generation of functional noncanonical donor splice sites by +2T variants in breast cancer susceptibility genes: impact on clinical interpretation.",
+          "authorString": "Llinares-Burguet I, Sanoguera-Miralles L, Bueno-Martínez E, García-Álvarez A, Valenzuela-Palomo A, Pérez-Segura P, de la Hoya M, Velasco-Sampedro EA.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "41230741",
+          "doi": "10.1002/path.6497",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Tfcp2l1 recruits Thrap3 to sustain ESC self-renewal via  <i>Jmjd1c</i>  exon-5 splicing and DNA repair choice",
+          "authorString": "Lu W, Wang X, Li Y, Chen P, Zhu Y, Ye S.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": null,
+          "doi": "10.64898/2026.11.05.764592",
+          "isOpenAccess": "N",
+          "source": "PPR"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Bridging the Diagnostic Gap in Hereditary Cancers with Simple, Cost-Effective, High-Throughput RNA Splicing Analysis.",
+          "authorString": "Amiot J, Levacher C, Thibaut LM, Lienard G, Vasseur S, Quenez O, Coutant S, Fourneaux S, Charbonnier F, Thorn H, Legros A, Aucouturier C, Castéra L, Leman R, Kasper E, Baert-Desurmont S, Krieger S, Ruminy P, Houdayer C.",
+          "journalTitle": null,
+          "pubYear": "2025",
+          "pmid": "40712994",
+          "doi": "10.1016/j.jmoldx.2025.06.003",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Clinical variant interpretation comparing two saturation genome editing-based functional studies for &lt;i&gt;BRCA2&lt;/i&gt;.",
+          "authorString": "Shin JH, Park KS, Kim YG, Jang MA, Jang JH, Kim JW.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42110911",
+          "doi": "10.3389/fgene.2026.1803717",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The HDAC8-U2AF1 Axis Dysregulates DNA Damage-Responsive RNA Splicing and Creates Targetable Vulnerabilities in Acute Myeloid Leukemia.",
+          "authorString": "Zhang L, Fu YH, Hua WK, Chen YC, Nguyen LXT, He X, Guo W, Zhu Y, Tseng CY, Chen Z, Dong H, Zhang L, Zhang B, Stark JM, Li L, Marcucci G, Kuo YH.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42847724",
+          "doi": "10.1158/0008-5472.can-25-5027",
+          "isOpenAccess": "N",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs: from functional mechanisms to diagnostic and therapeutic targets.",
+          "authorString": "Tan L, Qiu R, Wijaya CS, Jin H, Zhu L, Luo J.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43108067",
+          "doi": "10.1038/s41392-026-03105-5",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "Circular RNAs in tumor immunity and immunotherapy of breast cancer.",
+          "authorString": "Jiang Y, Wang YW, Zhang K.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42812959",
+          "doi": "10.3389/fimmu.2026.1923329",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "The Cholecystokinin-B Receptor as a Candidate Diagnostic Biomarker and Translational Target for Precision Oncology in Pancreatic Cancer.",
+          "authorString": "Smith JP.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "43026872",
+          "doi": "10.3390/cancers18213551",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        },
+        {
+          "search_kind": "gene_context",
+          "title": "A functional landscape for chromosome 17q in neuroblastoma: balancing replication stress and genomic stability.",
+          "authorString": "Hilgert E, Depestel L, Van Roy N, Roberts S, Durinck K, Speleman F.",
+          "journalTitle": null,
+          "pubYear": "2026",
+          "pmid": "42567898",
+          "doi": "10.1038/s41416-026-03569-w",
+          "isOpenAccess": "Y",
+          "source": "MED"
+        }
+      ],
+      "citation_verification_performed": false,
+      "evidence_gaps": [
+        "No exact-variant literature record found by the configured searches."
+      ],
+      "human_review_required": true
+    },
+    "evidence_gaps_by_module": {
+      "clinical": [],
+      "population": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "functional": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "literature": [
+        "No exact-variant literature record found by the configured searches."
+      ]
+    },
+    "evidence_conflicts": [],
+    "interpretation": {
+      "clinical_classification_assigned": false,
+      "pathogenicity_assigned": false,
+      "human_review_required": true
+    },
+    "limitations": [
+      "No pathogenicity classification is assigned.",
+      "Population frequency is not clinical evidence of pathogenicity.",
+      "VEP predictions are not experimental functional assays.",
+      "Literature search hits require full-text relevance review.",
+      "GenomeIndia is not integrated; South Asian gnomAD is not India-specific."
+    ]
+  }
+}

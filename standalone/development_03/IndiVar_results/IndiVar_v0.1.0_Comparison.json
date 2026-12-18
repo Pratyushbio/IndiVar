@@ -1,0 +1,32 @@
+{
+  "variant": {
+    "gene": "BRCA1",
+    "hgvs": "c.5193+15T>A",
+    "transcript": "ENST00000357654",
+    "case_id": "BRCA1_c.5193_plus_15T_A"
+  },
+  "comparison_type": "capability and output comparison",
+  "baseline": "Frozen IndiVar v0.1.0: deterministic agents consume a supplied evidence snapshot; external retrieval is not initiated by the agents.",
+  "standalone": "This runner retrieves ClinVar, Ensembl VEP, gnomAD and Europe PMC candidate records before running domain agents.",
+  "domains": {
+    "clinical": {
+      "v0.1.0": "Consumes supplied ClinVar-related fields; no agent-initiated retrieval.",
+      "standalone": "NCBI ClinVar retrieval and assertion extraction."
+    },
+    "population": {
+      "v0.1.0": "Consumes supplied GenomeIndia/gnomAD fields.",
+      "standalone": "Attempts gnomAD exome/genome global and South Asian frequency retrieval; GenomeIndia remains optional."
+    },
+    "functional": {
+      "v0.1.0": "Consumes supplied VEP/SIFT/PolyPhen fields.",
+      "standalone": "Retrieves Ensembl VEP transcript annotation; no experimental assay or SpliceAI integration yet."
+    },
+    "literature": {
+      "v0.1.0": "Accepts supplied literature records; retrieval not performed in reviewed runs.",
+      "standalone": "Queries Europe PMC and separates exact-variant from gene-context records."
+    }
+  },
+  "legacy_pipeline_execution": "not_run",
+  "reason": "The frozen v0.1.0 source package is not bundled here. Place its unchanged src/indivar directory on PYTHONPATH and run with --legacy-src to enable the optional baseline execution.",
+  "important": "This is a transparent capability comparison, not a head-to-head performance validation. Do not interpret it as proof that the standalone system is more accurate."
+}

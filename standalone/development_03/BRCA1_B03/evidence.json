@@ -1,0 +1,1089 @@
+{
+  "variant": {
+    "gene": "BRCA1",
+    "hgvs": "c.5193+15T>A",
+    "transcript": "ENST00000357654",
+    "case_id": "BRCA1_c.5193_plus_15T_A"
+  },
+  "run_timestamp_utc": "2026-12-18T08:34:55.495828+00:00",
+  "retrieval": {
+    "ensembl_vep": {
+      "status": "retrieved",
+      "source": "Ensembl Variant Effect Predictor REST API",
+      "url": "https://rest.ensembl.org/vep/human/hgvs/ENST00000357654:c.5193+15T%3EA",
+      "input": "ENST00000357654:c.5193+15T>A",
+      "assembly_name": "GRCh38",
+      "seq_region_name": "17",
+      "start": 43063318,
+      "end": 43063318,
+      "allele_string": "T/A",
+      "most_severe_consequence": "intron_variant",
+      "transcript_consequence": {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1100",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "BRCA1",
+        "variant_allele": "A",
+        "gene_id": "ENSG00000012048",
+        "transcript_id": "ENST00000357654"
+      },
+      "transcript_consequence_count": 45,
+      "raw": {
+        "seq_region_name": "17",
+        "allele_string": "T/A",
+        "assembly_name": "GRCh38",
+        "transcript_consequences": [
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00000352993",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000357654"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant",
+              "NMD_transcript_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "biotype": "nonsense_mediated_decay",
+            "variant_allele": "A",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000461221",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000461574",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding"
+          },
+          {
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000468300",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000470026"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00000471181",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER"
+          },
+          {
+            "consequence_terms": [
+              "downstream_gene_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "gene_symbol_source": "HGNC",
+            "distance": 3956,
+            "strand": -1,
+            "transcript_id": "ENST00000472490",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "retained_intron"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000473961",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A"
+          },
+          {
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000476777",
+            "gene_id": "ENSG00000012048",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000477152",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "transcript_id": "ENST00000478531",
+            "gene_id": "ENSG00000012048",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "strand": -1
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000484087",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "variant_allele": "A"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "transcript_id": "ENST00000489037",
+            "gene_id": "ENSG00000012048",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "gene_symbol_source": "HGNC",
+            "strand": -1
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00000491747",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "transcript_id": "ENST00000493795",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "gene_symbol_source": "HGNC",
+            "strand": -1
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000493919",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding"
+          },
+          {
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "transcript_id": "ENST00000494123",
+            "gene_id": "ENSG00000012048",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000497488",
+            "gene_id": "ENSG00000012048",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000586385",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "transcript_id": "ENST00000591534",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "gene_symbol_source": "HGNC",
+            "strand": -1
+          },
+          {
+            "transcript_id": "ENST00000591849",
+            "gene_id": "ENSG00000012048",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000618469",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00000634433",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000644379"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "transcript_id": "ENST00000644555",
+            "gene_id": "ENSG00000012048"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "transcript_id": "ENST00000652672",
+            "gene_id": "ENSG00000012048",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "gene_symbol_source": "HGNC",
+            "strand": -1
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "transcript_id": "ENST00000713676",
+            "gene_id": "ENSG00000012048"
+          },
+          {
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "transcript_id": "ENST00000899954",
+            "gene_id": "ENSG00000012048",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00000921914",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00000921915",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00000921916",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1"
+          },
+          {
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000945268",
+            "gene_id": "ENSG00000012048",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00000945269",
+            "gene_id": "ENSG00000012048",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "transcript_id": "ENST00001010568",
+            "gene_id": "ENSG00000012048",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "gene_symbol_source": "HGNC",
+            "strand": -1,
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001010569",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding"
+          },
+          {
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "transcript_id": "ENST00001076718",
+            "gene_id": "ENSG00000012048",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER"
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076719",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "variant_allele": "A",
+            "gene_symbol": "BRCA1",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076720"
+          },
+          {
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "biotype": "protein_coding",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "transcript_id": "ENST00001076721",
+            "gene_id": "ENSG00000012048",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER"
+          },
+          {
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076722"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "nonsense_mediated_decay",
+            "transcript_id": "ENST00001076723",
+            "gene_id": "ENSG00000012048",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant",
+              "NMD_transcript_variant"
+            ]
+          },
+          {
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076724",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          },
+          {
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "gene_id": "ENSG00000012048",
+            "transcript_id": "ENST00001076725",
+            "strand": -1,
+            "gene_symbol_source": "HGNC",
+            "hgnc_id": "HGNC:1100",
+            "impact": "MODIFIER",
+            "consequence_terms": [
+              "intron_variant"
+            ]
+          },
+          {
+            "impact": "MODIFIER",
+            "hgnc_id": "HGNC:1100",
+            "consequence_terms": [
+              "intron_variant"
+            ],
+            "gene_symbol": "BRCA1",
+            "variant_allele": "A",
+            "biotype": "protein_coding",
+            "transcript_id": "ENST00001136804",
+            "gene_id": "ENSG00000012048",
+            "strand": -1,
+            "gene_symbol_source": "HGNC"
+          }
+        ],
+        "start": 43063318,
+        "input": "ENST00000357654:c.5193+15T>A",
+        "colocated_variants": [
+          {
+            "end": 43063318,
+            "var_synonyms": {
+              "ClinVar": [
+                "RCV001194350",
+                "RCV001076979",
+                "VCV000868143",
+                "RCV001072474",
+                "VCV000865120",
+                "RCV001072473",
+                "VCV000865119",
+                "RCV001506471"
+              ]
+            },
+            "id": "rs2051850619",
+            "seq_region_name": "17",
+            "allele_string": "A/C/G/T",
+            "phenotype_or_disease": 1,
+            "start": 43063318,
+            "strand": 1,
+            "clin_sig": [
+              "likely_benign"
+            ],
+            "clin_sig_ref_allele": "A",
+            "clin_sig_allele": "T:likely_benign"
+          }
+        ],
+        "strand": -1,
+        "end": 43063318,
+        "most_severe_consequence": "intron_variant",
+        "id": "ENST00000357654:c.5193+15T>A"
+      }
+    },
+    "clinvar": {
+      "status": "records_found",
+      "search": {
+        "status": "records_found",
+        "search_queries": [
+          "BRCA1[gene] AND \"c.5193+15T>A\""
+        ],
+        "record_ids": [
+          "868143"
+        ]
+      },
+      "records": [
+        {
+          "uid": "868143",
+          "accession": "VCV000868143.22",
+          "title": "NM_007294.4(BRCA1):c.5193+15T>A",
+          "clinical_assertions": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000017.11:43063317:A:T",
+          "molecular_consequence": [
+            "intron variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Likely benign",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "last_evaluated": "2024/12/17 00:00",
+          "uid": "868143",
+          "accession": "VCV000868143.22"
+        }
+      ],
+      "errors": [],
+      "source": "NCBI ClinVar ESummary"
+    },
+    "gnomad": {
+      "status": "variant_not_found",
+      "dataset": "gnomad_r4",
+      "variant_id": null,
+      "exomes": null,
+      "genomes": null,
+      "error": "No matching variant was returned by gnomAD r4 for the tested allele representations. This does not mean allele frequency is zero.",
+      "lookup_attempts": [
+        {
+          "variant_id": "17-43063318-T-A",
+          "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+        },
+        {
+          "variant_id": "17-43063318-A-T",
+          "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+        }
+      ]
+    },
+    "europe_pmc": {
+      "status": "retrieved",
+      "search_statuses": [
+        {
+          "kind": "exact_variant",
+          "query": "\"c.5193+15T>A\" AND BRCA1",
+          "hit_count": 0
+        },
+        {
+          "kind": "transcript_variant",
+          "query": "\"c.5193+15T>A\" AND \"ENST00000357654\"",
+          "hit_count": 0
+        },
+        {
+          "kind": "gene_context",
+          "query": "BRCA1 AND (splicing OR intronic OR \"RNA assay\")",
+          "error": "Request failed"
+        }
+      ],
+      "records": [],
+      "variant_specific_records": [],
+      "gene_context_records": []
+    }
+  },
+  "agents": {
+    "clinical": {
+      "agent": "Clinical Evidence Agent",
+      "status": "records_found",
+      "records": [
+        {
+          "uid": "868143",
+          "accession": "VCV000868143.22",
+          "title": "NM_007294.4(BRCA1):c.5193+15T>A",
+          "clinical_assertions": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000017.11:43063317:A:T",
+          "molecular_consequence": [
+            "intron variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Likely benign",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "last_evaluated": "2024/12/17 00:00",
+          "uid": "868143",
+          "accession": "VCV000868143.22"
+        }
+      ],
+      "findings": [
+        "ClinVar returned classification assertions; review status is retained per assertion."
+      ],
+      "evidence_gaps": [],
+      "human_review_required": true,
+      "pathogenicity_assigned": false
+    },
+    "population": {
+      "agent": "Population Evidence Agent",
+      "status": "variant_not_found",
+      "gnomad": {
+        "status": "variant_not_found",
+        "dataset": "gnomad_r4",
+        "variant_id": null,
+        "exomes": null,
+        "genomes": null,
+        "error": "No matching variant was returned by gnomAD r4 for the tested allele representations. This does not mean allele frequency is zero.",
+        "lookup_attempts": [
+          {
+            "variant_id": "17-43063318-T-A",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          },
+          {
+            "variant_id": "17-43063318-A-T",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          }
+        ]
+      },
+      "genomeindia": {
+        "status": "not_configured",
+        "allele_frequency": null
+      },
+      "findings": [
+        "gnomAD frequencies are population observations, not pathogenicity classifications."
+      ],
+      "evidence_gaps": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "human_review_required": true
+    },
+    "functional": {
+      "agent": "Functional Evidence Agent",
+      "status": "retrieved",
+      "consequence_terms": [
+        "intron_variant"
+      ],
+      "impact": "MODIFIER",
+      "transcript_id": "ENST00000357654",
+      "hgvsc": null,
+      "hgvsp": null,
+      "protein_start": null,
+      "amino_acids": null,
+      "sift_prediction": null,
+      "sift_score": null,
+      "polyphen_prediction": null,
+      "polyphen_score": null,
+      "spliceai": null,
+      "experimental_functional_evidence": "not retrieved",
+      "findings": [
+        "Ensembl VEP annotation is computational annotation, not an experimental functional assay."
+      ],
+      "evidence_gaps": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "human_review_required": true
+    },
+    "literature": {
+      "agent": "Literature Evidence Agent",
+      "status": "retrieved",
+      "retrieval_performed": null,
+      "variant_specific_records": [],
+      "gene_context_records": [],
+      "citation_verification_performed": false,
+      "evidence_gaps": [
+        "No exact-variant literature record found by the configured searches.",
+        "No gene-context literature record found by the configured searches."
+      ],
+      "human_review_required": true
+    }
+  },
+  "synthesis": {
+    "agent": "Evidence Synthesis Agent",
+    "status": "synthesis_completed",
+    "variant": {
+      "gene": "BRCA1",
+      "hgvs": "c.5193+15T>A",
+      "transcript": "ENST00000357654",
+      "case_id": "BRCA1_c.5193_plus_15T_A"
+    },
+    "module_status": {
+      "clinical": "records_found",
+      "population": "variant_not_found",
+      "functional": "retrieved",
+      "literature": "retrieved"
+    },
+    "clinical_evidence": {
+      "agent": "Clinical Evidence Agent",
+      "status": "records_found",
+      "records": [
+        {
+          "uid": "868143",
+          "accession": "VCV000868143.22",
+          "title": "NM_007294.4(BRCA1):c.5193+15T>A",
+          "clinical_assertions": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "aggregate_germline_entries": [
+            {
+              "description": "Likely benign",
+              "classification": "Likely benign",
+              "review_status": "criteria provided, multiple submitters, no conflicts",
+              "last_evaluated": "2024/12/17 00:00"
+            }
+          ],
+          "canonical_spdi": "NC_000017.11:43063317:A:T",
+          "molecular_consequence": [
+            "intron variant"
+          ]
+        }
+      ],
+      "classification_assertions": [
+        {
+          "classification": "Likely benign",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "last_evaluated": "2024/12/17 00:00",
+          "uid": "868143",
+          "accession": "VCV000868143.22"
+        }
+      ],
+      "findings": [
+        "ClinVar returned classification assertions; review status is retained per assertion."
+      ],
+      "evidence_gaps": [],
+      "human_review_required": true,
+      "pathogenicity_assigned": false
+    },
+    "population_evidence": {
+      "agent": "Population Evidence Agent",
+      "status": "variant_not_found",
+      "gnomad": {
+        "status": "variant_not_found",
+        "dataset": "gnomad_r4",
+        "variant_id": null,
+        "exomes": null,
+        "genomes": null,
+        "error": "No matching variant was returned by gnomAD r4 for the tested allele representations. This does not mean allele frequency is zero.",
+        "lookup_attempts": [
+          {
+            "variant_id": "17-43063318-T-A",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          },
+          {
+            "variant_id": "17-43063318-A-T",
+            "message": "400 Client Error: Bad Request for url: https://gnomad.broadinstitute.org/api"
+          }
+        ]
+      },
+      "genomeindia": {
+        "status": "not_configured",
+        "allele_frequency": null
+      },
+      "findings": [
+        "gnomAD frequencies are population observations, not pathogenicity classifications."
+      ],
+      "evidence_gaps": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "human_review_required": true
+    },
+    "functional_evidence": {
+      "agent": "Functional Evidence Agent",
+      "status": "retrieved",
+      "consequence_terms": [
+        "intron_variant"
+      ],
+      "impact": "MODIFIER",
+      "transcript_id": "ENST00000357654",
+      "hgvsc": null,
+      "hgvsp": null,
+      "protein_start": null,
+      "amino_acids": null,
+      "sift_prediction": null,
+      "sift_score": null,
+      "polyphen_prediction": null,
+      "polyphen_score": null,
+      "spliceai": null,
+      "experimental_functional_evidence": "not retrieved",
+      "findings": [
+        "Ensembl VEP annotation is computational annotation, not an experimental functional assay."
+      ],
+      "evidence_gaps": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "human_review_required": true
+    },
+    "literature_evidence": {
+      "agent": "Literature Evidence Agent",
+      "status": "retrieved",
+      "retrieval_performed": null,
+      "variant_specific_records": [],
+      "gene_context_records": [],
+      "citation_verification_performed": false,
+      "evidence_gaps": [
+        "No exact-variant literature record found by the configured searches.",
+        "No gene-context literature record found by the configured searches."
+      ],
+      "human_review_required": true
+    },
+    "evidence_gaps_by_module": {
+      "clinical": [],
+      "population": [
+        "gnomAD population frequencies unavailable or variant not found."
+      ],
+      "functional": [
+        "SIFT prediction unavailable for the selected transcript/consequence.",
+        "PolyPhen prediction unavailable for the selected transcript/consequence.",
+        "SpliceAI and independent experimental assay retrieval are not integrated in this version."
+      ],
+      "literature": [
+        "No exact-variant literature record found by the configured searches.",
+        "No gene-context literature record found by the configured searches."
+      ]
+    },
+    "evidence_conflicts": [],
+    "interpretation": {
+      "clinical_classification_assigned": false,
+      "pathogenicity_assigned": false,
+      "human_review_required": true
+    },
+    "limitations": [
+      "No pathogenicity classification is assigned.",
+      "Population frequency is not clinical evidence of pathogenicity.",
+      "VEP predictions are not experimental functional assays.",
+      "Literature search hits require full-text relevance review.",
+      "GenomeIndia is not integrated; South Asian gnomAD is not India-specific."
+    ]
+  }
+}
